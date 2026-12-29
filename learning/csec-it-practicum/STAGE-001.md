@@ -1,42 +1,44 @@
 <!--
-STAGE-001.md — the active stage packet for Stage 1: Map the Syllabuses.
-What it is for: learn the scope of both curricula and produce a prioritised map.
+STAGE-001.md — the active stage packet for Stage 1: Decode a Syllabus Entry.
+What it is for: learn to read and explain one source-checked entry from each curriculum.
 How it changes: generated when active. Completed stage files are preserved.
 -->
-# Stage 001 — Map the Syllabuses
+# Stage 001 — Decode a Syllabus Entry
 
 **Status:** Active
 **Bloom focus:** Remember → Understand → Apply
-**Estimated effort:** ~2–3 focused hours (sizing only — not a deadline)
-**Prerequisite:** None; use your prior classroom experience only as a memory cue, not as proof that a topic is mastered.
+**Estimated effort:** ~1–2 focused hours (sizing only — not a deadline)
+**Prerequisite:** None; no prior knowledge of either syllabus or its topics is expected.
 
 ## 1. Quick Win (5–15 minutes)
 
-**Warm-up retrieval (2–3 minutes, spaced review):** Without looking anything up, write down three IT topics you remember seeing or pair-teaching during practicum and one thing a student did for each. If you remember fewer than three, write what you do remember and mark the rest “not retrievable yet.”
+Here, **NSC** means Jamaica’s National Standards Curriculum; **CSEC IT** means the Information Technology syllabus for the Caribbean Secondary Education Certificate; **CXC** means the Caribbean Examinations Council, which publishes the CSEC syllabus.
 
-**The win (remaining 7–10 minutes, producing a visible result):** Start a two-column sheet titled “NSC Grades 7–9” and “CSEC Grades 10–11.” Add remembered topics under the best-fit heading, put a `?` beside uncertain placements, and add an “unknowns to verify” list. Save it as your first syllabus-map draft; it is a baseline, not a score.
+**Warm-up retrieval (2–3 minutes, spaced review):** There is no previous stage and no curriculum knowledge is required. Read this model first: `Official heading: Section 5 — Spreadsheets | What I can say so far: this is a CSEC IT section title | What I still need to check: what students must do`. Now write one question you would ask the syllabus about that heading. “Not sure yet” is a complete, acceptable starting point; this is not scored.
 
-**Done when:** You have one saved page that separates memory from verified facts and names at least three questions to answer from the official documents.
+**The win (remaining 7–10 minutes, producing a visible result):** Without opening another file or searching the web, complete this line: `NSC Grade 7, Term 1, Unit 2 (printed p. 9): Foundation of Hardware and Software. I need to find out: ______.` The heading is already verified; you are not being asked to know its topic details yet. Reply with the completed line in chat; no separate document, page layout, or file is needed.
+
+**Done when:** You have one question attached to the supplied heading. No internet access or syllabus lookup is needed for this quick win.
 
 ## 2. Prerequisite retrieval check
 
-Closed-book, write short responses; these are generated answers, not a recognition quiz:
+No prior knowledge is required, and this is not a pass/fail test. Use the worked example below, then try this short production check:
 
-1. Name one IT topic you observed or taught and describe the learner action you remember.
-2. Turn that topic into one observable student outcome beginning “By the end, students can…”
-3. In your own words, distinguish a syllabus outcome, a learning activity, and evidence that students learned.
+1. Copy the exact heading from the example.
+2. Write one possible plain-language interpretation, labeling it as your interpretation rather than official wording.
+3. Add one fact you still need to verify in the document.
 
-**If this is hard:** Use your practicum memory to write one concrete classroom episode, then label the topic, the student action, and what the teacher could observe. Retry once without notes. If it is still difficult, tell the coach; a small prerequisite-remediation stage will be inserted without changing your history.
+**If this is hard:** Use the example as a model: an official heading is copied exactly; an interpretation is your own explanation; anything not confirmed in the source stays marked “not checked.” Retry once if useful, or move on—this check does not block you.
 
 ## 3. Guide
 
 ### Concepts
 
-Treat the syllabus as a map of **what learners should know or do**, not a list of lesson titles to memorize. For each item, capture: grade/section, intended knowledge or performance, prerequisite links, practical tool or artifact (if any), how learning is assessed, and what you personally need to refresh. Keep the official wording beside your plain-language summary so that simplifying it does not erase the required outcome.
+An **objective** is a specific statement of what learners should know or be able to do. A **curriculum unit** is a named chunk of teaching content. Keep the source’s exact heading or objective separate from your explanation; if the source does not answer a question, write “not checked” rather than guessing.
 
-The Jamaican NSC guide is organized around three broad strands: **Computer Components and Operations / Foundations of Hardware and Software**, **Digital Citizenship**, and **Computational Thinking and Practice**. The official Grades 7–9 guide also contains grade-level scope/sequence and units of work; use those tables to record what is taught in each grade rather than assuming the same topic repeats at the same depth.
+**Scope and sequence** means the curriculum’s outline of what is taught and how it is arranged across grades or terms. In the Jamaica NSC guide, the contents list “Scope and Sequence,” followed by units for Grades 7–9. For this stage, use one Grade 7 unit only; you will make a broader map in the next stage.
 
-The located CXC CSEC IT syllabus has eight sections:
+The located CXC CSEC IT syllabus lists eight sections. You do not need to memorize or map all eight for this stage; Section 5 is used as the small worked example:
 
 1. Computer Fundamentals and Information Processing
 2. Computer Networks and Web Technologies
@@ -47,53 +49,73 @@ The located CXC CSEC IT syllabus has eight sections:
 7. Problem-Solving and Program Design
 8. Program Implementation
 
-The CXC document found is marked `CXC 30/G/SYLL 17`, effective for examinations from May–June 2020. It estimates approximately 160 hours of instruction across the fourth and fifth years. This describes the planned student course, not a required amount of solo teacher study. Since the CXC site has a current syllabus repository, check it and your school’s adopted syllabus before relying on old assessment or SBA details.
+The CXC PDF linked below is marked `CXC 30/G/SYLL 17` and says it is effective for examinations from May–June 2020. The official CXC repository is also linked below; use it to check whether a newer version is posted. If the school’s adopted version is not yet known, label that fact “to confirm”—do not let it block this introductory stage.
 
-**Worked example — turn a topic into a teaching-prep row:**
+**Worked example — keep source facts and your own question separate:**
 
-| Curriculum / location | Outcome in plain language | Learner must produce/do | How learning is checked | My evidence / gap / next action |
-|---|---|---|---|---|
-| CSEC / Spreadsheets (verify exact objective in the current syllabus) | Use a spreadsheet to calculate and present information | A saved sheet with formulas and a clearly labelled chart | Inspect formulas and chart, then ask learner to explain one result | No current artifact shown; make a practice sheet and explain it without notes |
+| Field | Example |
+|---|---|
+| Curriculum / location | Jamaica NSC, Grade 7, Term 1, Unit 2 |
+| Exact official heading | Foundation of Hardware and Software |
+| Source location | NSC guide, printed page 9 |
+| What the heading means | Not explained yet; check the unit’s objectives |
+| Question / next step | What are Grade 7 learners expected to know or do in this unit? |
 
-Do not treat “I have used Excel” as evidence for every spreadsheet objective. The relevant evidence is whether you can produce the required artifact, explain the choices, troubleshoot likely errors, and then help a learner do the same. Likewise, a CS degree or coding work may transfer to algorithms but does not automatically show mastery of hardware, word processing, networks, spreadsheets, or teaching practice.
+Do not treat a heading as a complete lesson requirement. Later, the larger syllabus-map stage will help you trace objectives, assessment, and practical expectations across both curricula.
 
 ### Resources (hybrid: anchored + current)
 
-1. **[National Standards Curriculum Guide: Information Technology, Grades 7–9](https://pep.moey.gov.jm/wp-content/uploads/2020/09/MOE-_NSC_INFORMATION-TECHNOLOGY_Grades-7-9-Jan-2020.pdf)** — Jamaica Ministry of Education-hosted guide · Free. Use its scope and sequence, grade units, learning outcomes, and teacher guidance. *Verify this link is live and current.*
-2. **[CSEC Information Technology Syllabus, CXC 30/G/SYLL 17](https://www.cxc.org/wp-content/uploads/2018/11/CSEC-Information-Technology-Syllabus.pdf)** — Caribbean Examinations Council · Free. Use the eight sections, objectives, suggested time allocation, assessment, and SBA guidance; note its stated May–June 2020 effective date. *Verify this link is live and current.*
-3. **[CXC Syllabuses and Standards repository](https://www.cxc.org/syllabus-downloads)** — Caribbean Examinations Council · Free. Check whether a newer or amended CSEC IT syllabus is listed before detailed planning. *Verify this link is live and current.*
+1. **[National Standards Curriculum Guide: Information Technology, Grades 7–9](https://pep.moey.gov.jm/wp-content/uploads/2020/09/MOE-_NSC_INFORMATION-TECHNOLOGY_Grades-7-9-Jan-2020.pdf)** — Jamaica Ministry of Education-hosted guide · Free. Start at the contents entry “Scope and Sequence”; the worked Grade 7 example is Term 1, Unit 2, printed page 9. *Verify this link is live and current.*
+2. **[CSEC Information Technology Syllabus, CXC 30/G/SYLL 17](https://www.cxc.org/wp-content/uploads/2018/11/CSEC-Information-Technology-Syllabus.pdf)** — Caribbean Examinations Council · Free. The contents are on printed page 5; use the contents to jump to Section 5, “Spreadsheets.” The cover states that this version is effective from May–June 2020. *Verify this link is live and current.*
+3. **[CXC Syllabuses and Standards repository](https://www.cxc.org/syllabus-downloads)** — Caribbean Examinations Council · Free. Check whether the school should use a newer or amended CSEC IT syllabus; confirm the adopted version with the school. *Verify this link is live and current.*
+
+**You do not need to search for other guides or websites for this stage.** Open the linked PDF and use its contents or the built-in Find command (`Ctrl+F` on most computers) with the exact heading supplied here.
 
 **Search queries used (re-run to refresh):**
-- `official Jamaica National Standards Curriculum Information Technology grades 7 8 9 PDF NSC IT curriculum`
-- `site:cxc.org "CSEC Information Technology" syllabus pdf CXC 30 G SYLL 17`
-- `site:cxc.org Information Technology syllabus CSEC syllabus 2024 CXC 30/G/SYLL 17 pdf`
+- `site:pep.moey.gov.jm National Standards Curriculum Information Technology Grades 7-9 guide Jamaica PDF scope sequence`
+- `site:cxc.org CSEC Information Technology syllabus PDF current CXC 30/G/SYLL 17 2025`
+- `site:cxc.org/syllabus-downloads Information Technology CSEC syllabus 2025`
 
 ## 4. Practice assignments
 
-1. **Build the verified scope map.** Read the NSC scope and sequence and record the grade-level units/objectives for Grades 7, 8, and 9 under their strand. Self-check: each grade is represented, the labels match the document, and unclear items are flagged rather than guessed.
-2. **Map CSEC objectives and evidence.** List all eight sections and, for each, add a few representative objectives, expected practical work (where applicable), and the assessment component that checks it. Self-check against the syllabus text and current CXC repository; distinguish the 2020-effective document from any newer version.
-3. **Crosswalk repeated ideas.** Create a short table with at least six topics appearing across or adjacent to the NSC and CSEC years (for example, computer components, networking, digital citizenship, algorithms, productivity tools, or databases). Note what seems to deepen, what is new, and any sequence you need to verify. Self-check: do not claim a progression unless both documents support it.
-4. **Create your personal gap and priority list.** For each curriculum area, label evidence as “can produce now,” “needs refresh,” or “not yet checked,” and attach a concrete next action. Rank 3–5 high-priority areas using: likely practicum relevance, whether it requires hands-on software access, and how much it unlocks later topics. This ranking is provisional until your cooperating teacher confirms assignments.
+1. **Make the first NSC entry.** Open the linked NSC guide and find Grade 7, Term 1, Unit 2, “Foundation of Hardware and Software” (printed page 9). Copy one objective exactly and record the page. Self-check: keep the exact words separate from your one-sentence explanation.
+2. **Make one CSEC entry.** Open the linked CXC PDF, go to printed contents page 5, then use its Section 5 “Spreadsheets” heading to locate one objective. Copy the objective and page/section. Self-check: do not infer a required practical task unless the syllabus states it.
+3. **Check one of your starting topics.** Choose a topic from your preliminary notes in `learning/stages/001/Quick-Win.md` (for example, spreadsheet operations or input/output devices). Treat it as a possibility, not a curriculum fact, and check where or whether it appears in the linked official documents. Record the exact document, section/page, and any objective you find. If you cannot locate it, write “not located” and the next lookup question. Self-check: do not infer its grade or syllabus placement, and do not guess.
 
-**Self-check:** Can another teacher follow your source trail? Can you distinguish the two curricula and their grade/assessment structures? Does every “mastered” claim point to something you can currently produce or teach, rather than familiarity or past exposure?
+**Self-check:** Can someone follow the page/section you cited? Can they tell which words came from the official document and which are your explanation? Are unknowns clearly marked instead of filled with guesses?
 
 ## 5. Gate rubric
 
 ### Gate task (production required)
 
-Submit a source-backed syllabus map (a table or concept map is fine) covering NSC Grades 7–9 and CSEC IT Grades 10–11. Include NSC strands and grade-level units, all eight CSEC sections, the practical/assessment demands you can verify, at least six cross-curriculum links or differences, and a prioritized gap list with a concrete next action for each priority. Add links or page/section references to the official source for each major claim. Mark uncertain or potentially outdated information explicitly. Do not submit a list copied from the sources without your own plain-language synthesis and prioritization.
+Reply in chat using the template below; no separate file or page layout is required. Use the two official PDFs linked above; checking the CXC repository for a newer version is optional and is not required to pass this introductory gate. Produce one source-checked NSC entry and one CSEC entry, each with an exact heading/objective, a source location, your plain-language explanation, and one thing you still need to verify. You may write “not checked” when a source does not answer a field yet.
+
+```text
+NSC entry
+Grade / term / unit:
+Exact official heading or objective:
+My plain-language explanation:
+Source page or section:
+Not checked yet / question to follow up:
+
+CSEC entry
+Section:
+Exact official heading or objective:
+My plain-language explanation:
+Source page or section:
+Not checked yet / question to follow up:
+```
 
 ### Rubric (criterion-referenced)
 
-Score each criterion 0–2: **0 = not shown, 1 = partly shown, 2 = clearly met.** Total is divided by 10. **Pass threshold: 80%** (at least 8 of 10 points).
+Score each criterion 0–2: **0 = not shown, 1 = partly shown, 2 = clearly met.** Total is divided by 8. **Pass threshold: 80%** (at least 7 of 8 points).
 
 | # | Observable criterion (what the learner must show or produce) | Bloom level | Evidence that earns 2 |
 |---|---|---|---|
-| 1 | Maps the NSC structure and grade-level scope | Understand | All three grades and the three broad strands are identified, with grade-level details traceable to the guide. |
-| 2 | Maps the CSEC scope and assessment/practical requirements | Understand | All eight sections are correctly listed and significant assessment/practical demands are cited to the current source checked. |
-| 3 | Compares curriculum progression without inventing alignment | Analyze | At least six meaningful links/differences are stated in plain language and tied to evidence in both documents. |
-| 4 | Identifies personal learning gaps from evidence | Evaluate | Areas are separated into produce-now / refresh / unchecked, and any current mastery claim points to produced evidence. |
-| 5 | Chooses actionable preparation priorities | Apply | Three to five priorities have feasible next actions and are explicitly provisional where practicum assignments are unknown. |
+| 1 | Provides one NSC entry and one CSEC entry with source locations | Apply | Both entries identify the correct curriculum and point to a page or section where the heading/objective appears. |
+| 2 | Separates source wording from personal explanation | Understand | Exact wording is labeled as official, and each explanation is clearly the learner’s own plain-language summary. |
+| 3 | Explains what at least one entry asks learners to know or do without adding unsupported requirements | Apply | The explanation is consistent with the cited objective; anything not established is marked “not checked.” |
+| 4 | Identifies an unresolved question or next lookup | Evaluate | At least one specific unknown is honestly flagged with a useful next question. |
 
-**On pass:** append a dated entry to `PROGRESS.md`, mark this stage Passed in `ROADMAP.md`, then generate `STAGE-002.md` with a warm-up retrieval from this syllabus map.
+**On pass:** append a dated entry to `PROGRESS.md`, mark this stage Passed in `ROADMAP.md`, then generate `STAGE-002.md` for the full syllabus map, opening with retrieval from this stage’s two entries.
 **On fail:** receive targeted feedback for each unmet criterion and a retry task; append the attempt to `PROGRESS.md`; do not generate the next stage yet.
