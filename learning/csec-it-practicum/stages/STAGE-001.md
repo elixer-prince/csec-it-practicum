@@ -16,16 +16,16 @@ unchanged. If a prerequisite fails, a remediation stage is inserted (see
 
 This is both navigation and the saved checklist for this stage. Check an activity only after it is completed or you explicitly confirm completion. The Stage passed item is checked only after the gate passes. Keep these boxes current here so progress can be resumed from the saved file; access on another device depends on sharing or synchronizing this learning-system directory.
 
-- Quick Win
+- [x] Quick Win
   - [x] [Warm-up retrieval](#warm-up-retrieval)
   - [x] [Quick Win production](#quick-win-production)
 - [x] [Prerequisite retrieval check](#2-prerequisite-retrieval-check)
 - [x] [Guide review](#3-guide)
-- Practice assignments
+- [x] Practice assignments
   - [x] [Practice 1: Make one NSC entry](#practice-1-make-one-nsc-entry)
   - [x] [Practice 2: Make one CSEC entry](#practice-2-make-one-csec-entry)
   - [x] [Practice 3: Verify a different topic](#practice-3-verify-a-different-topic)
-- Gate
+- [x] Gate
   - [x] [Stage passed](#gate-result)
 
 **Submitting work:** Unless you explicitly pause to ask for help or an answer, your next message after an activity is treated as your attempt at that activity. I will respond to the work requested and give you the specific next step.
