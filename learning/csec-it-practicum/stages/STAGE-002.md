@@ -14,9 +14,9 @@ How it changes: preserve this stage's checklist and gate history. If the gate is
 
 This is both navigation and the saved checklist for this stage. Check an activity only after you submit it or explicitly confirm completion. Check a group only when every child activity is complete. The Stage passed item is checked only after the gate passes. Progress on another device is available only when this learning-system directory is shared or synchronized.
 
-- [ ] [Quick Win](#1-quick-win-5-15-minutes)
-  - [ ] [Warm-up retrieval](#warm-up-retrieval)
-  - [ ] [Quick Win production](#quick-win-production)
+- [x] [Quick Win](#1-quick-win-5-15-minutes)
+  - [x] [Warm-up retrieval](#warm-up-retrieval)
+  - [x] [Quick Win production](#quick-win-production)
 - [ ] [Prerequisite retrieval check](#2-prerequisite-retrieval-check)
 - [ ] [Guide review](#3-guide)
 - [ ] [Practice assignments](#4-practice-assignments)
@@ -26,29 +26,31 @@ This is both navigation and the saved checklist for this stage. Check an activit
 - [ ] [Gate](#5-gate-rubric)
   - [ ] [Stage passed](#gate-result)
 
-**Submitting work:** You may submit the work in chat, in parts, and reuse the tables below. Keep the source location beside each claim. Unless you clearly pause to ask for an answer or help, your next message after an activity is treated as its submitted work; I will check it and give you the specific next step.
+**Submitting work:** For each activity below, reply in this chat with the specified work; no separate file is required unless an activity explicitly says otherwise. Work may be sent in parts where the activity permits it. Keep the source location beside each claim. Unless you clearly pause to ask for an answer or help, your next message after an activity is treated as its submitted work; I will check it and give you the specific next step.
 
 ## 1. Quick Win (5–15 minutes)
 
 ### Warm-up retrieval
 
-Without reopening [Stage 001](STAGE-001.md) at first, recall the NSC entry and the CSEC entry you produced. What NSC unit did you cite, and what section did the CSEC document you used call “Spreadsheets”? If you do not remember, say “not sure yet.” Then compare with your Stage 001 entry. This is a brief review of your own completed work, not a test of the current syllabus edition. Submit your recall or “not sure yet” in chat; I will help you correct the edition/date distinction before you continue.
+Without reopening [Stage 001](STAGE-001.md) at first, recall the NSC entry and the CSEC entry you produced. What NSC unit did you cite, and what section did the CSEC document you used call “Spreadsheets”? If you do not remember, say “not sure yet.” Then compare with your Stage 001 entry. This is a brief review of your own completed work, not a test of the current syllabus edition. Reply in this chat with your recall or “not sure yet”; no separate file is required. I will help you correct the edition/date distinction before you continue.
 
 ### Quick Win production
 
 The search-indexed text of the official [CXC Information Technology subject page](https://www.cxc.org/subject/information-technology-csec) lists Spreadsheets as Section 7, while the [CSEC Information Technology syllabus PDF](https://www.cxc.org/wp-content/uploads/2018/11/CSEC-Information-Technology-Syllabus.pdf) identifies itself as CXC 30/G/SYLL 17, effective May–June 2020, and lists Spreadsheets as Section 5. This discrepancy does not tell us which edition your school uses.
 
-Submit this short note in chat, using “not located” or “to confirm” where needed:
+The [CXC Syllabuses and Standards repository](https://www.cxc.org/syllabus-downloads) currently links an Information Technology PDF labelled “[Revised 2017](https://www.cxc.org/wp-content/uploads/2018/11/CSEC-INFORMATION-TECHNOLOGY-SYLLABUS-Revised-2017.pdf).” Its title page gives the same identifier, CXC 30/G/SYLL 17, and the same May–June 2020 effective period as the PDF linked above. This check found no separate later CSEC IT syllabus or second 2020 edition in the repository; the difference in section numbers is between the subject-page outline and the syllabus PDF. The repository document is a current public source, but it does not confirm which edition a future placement’s school has adopted.
+
+Reply in this chat with this short note, using “not located” or “to confirm” where needed; no separate file is required. I will check that the source facts and the unresolved adoption question are kept separate.
 
 ```text
 CXC subject-page outline says:
-2020 PDF title / identifier / effective period:
-2020 PDF spreadsheet section:
+Repository-listed PDF title / identifier / effective period:
+Repository-listed PDF spreadsheet section:
 What the discrepancy confirms:
 What still needs confirmation with the school/cooperating teacher:
 ```
 
-I will check that the two source facts and the unresolved adoption question are kept separate. **Done when:** you have recorded both section numbers, the 2020 document identifier/effective period, and whether your school’s adopted edition is confirmed or still “to confirm.” No extra lookup is required for this Quick Win.
+Since you are not placed yet, record the school-adopted edition as “to confirm after placement”; do not treat your home country or the newest public CXC document as proof of school adoption. **Done when:** you have recorded both section numbers, the repository PDF’s title/identifier/effective period, the section-number discrepancy, and the current adoption status. The source findings above are enough; no contact with a school is needed for this Quick Win.
 
 ## 2. Prerequisite retrieval check
 
@@ -56,7 +58,7 @@ Stage 001 passed, so its source-reading method is the only prerequisite. Before 
 
 **Model:** “Official unit heading: ‘Foundation of Hardware and Software.’ Source: Jamaica NSC guide, Grade 7, Term 1, Unit 2, printed page 9. My interpretation: the heading groups hardware and software learning. Not checked: the exact objectives in the unit.” The final two fields are explicitly labeled as interpretation and unknown, not presented as source wording.
 
-Now produce a short source note from either Stage 001 entry. Include one source statement, its locator, your own explanation, and one item that remains unverified. Submit it in chat; I will check those four parts. If the earlier entry is not available from memory, use the model and say so; this check is supportive, not a pass/fail test. If a necessary earlier foundation is still missing after the model, tell me so a remediation stage can be added without changing completed history (see [CHANGELOG.md](../CHANGELOG.md)).
+Now produce a short source note from either Stage 001 entry. Include one source statement, its locator, your own explanation, and one item that remains unverified. Reply in this chat with the note; you do not need to create or save a separate file. I will check those four parts. If the earlier entry is not available from memory, use the model and say so; this check is supportive, not a pass/fail test. If a necessary earlier foundation is still missing after the model, tell me so a remediation stage can be added without changing completed history (see [CHANGELOG.md](../CHANGELOG.md)).
 
 ## 3. Guide
 
@@ -64,7 +66,7 @@ Now produce a short source note from either Stage 001 entry. Include one source 
 
 A **curriculum map** is a compact outline of where topics appear and what learners are expected to learn or demonstrate. An **assessment expectation** is a task or outcome the curriculum explicitly says will be assessed. I extracted the source facts below so you can check and interpret them without having to mine the full documents. “Not located” means the checked source did not provide evidence; it does not prove that a topic or requirement is absent.
 
-The [Jamaica National Standards Curriculum Guide: Information Technology, Grades 7–9](https://pep.moey.gov.jm/wp-content/uploads/2020/09/MOE-_NSC_INFORMATION-TECHNOLOGY_Grades-7-9-Jan-2020.pdf) contents identify the Grade 7 overview on printed page 1, Grade 8 on page 49, and Grade 9 on page 99. The listed unit titles are:
+The [Jamaica National Standards Curriculum Guide: Information Technology, Grades 7–9](https://pep.moey.gov.jm/wp-content/uploads/2020/09/MOE-_NSC_INFORMATION-TECHNOLOGY_Grades-7-9-Jan-2020.pdf) contents identify the Grade 7 overview on printed page 1, Grade 8 on page 49, and Grade 9 on page 99. Because the practicum placement and NSC jurisdiction are not confirmed, treat this as a verified example/candidate source, not as the assumed curriculum for your placement. The listed unit titles are:
 
 | Grade | Term | Unit headings listed in the guide |
 |---|---|---|
@@ -84,7 +86,7 @@ The linked [CSEC Information Technology syllabus, CXC 30/G/SYLL 17](https://www.
 
 ### Verify the CSEC edition before using the map
 
-An **adopted syllabus** is the edition the school or examination programme actually uses. The [CXC Syllabuses and Standards repository](https://www.cxc.org/syllabus-downloads) describes itself as the central repository for current CXC syllabuses, but the available page text and subject-page outline do not establish which document your school has adopted. The section-number difference above is evidence of a discrepancy, not proof that one outline supersedes the other for your class. Record the exact title, identifier/date, and source your school confirms. If you cannot obtain that information, mark adoption “to confirm” and tell me what source or confirmation is missing; I can extract the relevant items from another document you provide.
+An **adopted syllabus** is the edition the school or examination programme actually uses. The [CXC Syllabuses and Standards repository](https://www.cxc.org/syllabus-downloads) describes itself as the central repository for current CXC syllabuses and currently links the “Revised 2017” IT PDF described above. That document bears identifier CXC 30/G/SYLL 17 and is effective from May–June 2020, matching the prior PDF’s identifier and effective period. This repository check found no separate later CSEC IT syllabus or second 2020 edition, but it cannot establish which document your future school has adopted. The section-number difference above is between the subject-page outline and the PDF, not proof that one supersedes the other for your class. Because you are not placed yet, mark adoption “to confirm after placement”; once placed, confirm the exact title, identifier/date, and source with the school/cooperating teacher.
 
 ### Compare evidence, not similar-sounding titles
 
@@ -98,13 +100,13 @@ For every comparison, cite both curriculum locations where applicable. Write **o
 - `site:cxc.org/wp-content/uploads/2018/11/CSEC-Information-Technology-Syllabus.pdf "Paper 01" "Paper 02" "Paper 031" CSEC Information Technology`
 - `CSEC Information Technology CXC 30/G/SYLL 17 School-Based Assessment Paper 031 SBA requirements weighting 2020 pdf`
 
-After reviewing this guide, confirm in chat that you reviewed it and state whether the source excerpts are clear or if one needs correction. I will address questions and then point you to Practice 1. Guide review is complete only after you confirm it.
+After reviewing this guide, reply in this chat to confirm you reviewed it and state whether the source excerpts are clear or one needs correction; no separate file is required. I will address questions and then point you to Practice 1. Guide review is complete only after you confirm it.
 
 ## 4. Practice assignments
 
 ### Practice 1: Map the NSC
 
-Use the extracted NSC unit list above to build a compact map of Grades 7–9. Reproduce the headings by grade and term, identify two recurring strands and one change in the sequence across grades, and cite the overview-page landmarks provided above. Then check one listed title in the linked guide and report whether it matches the extract; do not search the full guide for every unit or infer detailed objectives from titles.
+Use the extracted Jamaica NSC unit list above to build a compact map of Grades 7–9 as a source-reading exercise. Reproduce the headings by grade and term, identify two recurring strands and one change in the sequence across grades, and cite the overview-page landmarks provided above. Mark whether this jurisdiction is applicable to your future placement as “to confirm.” Then check one listed title in the linked guide and report whether it matches the extract; do not search the full guide for every unit or infer detailed objectives from titles.
 
 | Grade / term | Unit headings from the extracted list | Pattern across grades (or “not established by titles”) | Source locator | One title checked / correction |
 |---|---|---|---|---|
@@ -112,13 +114,13 @@ Use the extracted NSC unit list above to build a compact map of Grades 7–9. Re
 | Grade 8 / Terms 1–3 |  |  | NSC overview, printed p. 49 |  |
 | Grade 9 / Terms 1–3 |  |  | NSC overview, printed p. 99 |  |
 
-Submit the table in chat. I will check the comparison and whether the one spot-check supports or corrects the extracted list.
+Reply in this chat with the completed table; no separate file is required. I will check the comparison and whether the one spot-check supports or corrects the extracted list.
 
-**Self-check:** Are all listed headings represented without changing their meaning? Do you distinguish a title from an objective or detailed requirement?
+**Self-check:** Before replying, check whether all listed headings are represented without changing their meaning and whether you distinguish a title from an objective or detailed requirement. You do not need to send separate answers to the self-check.
 
 ### Practice 2: Verify and map the CSEC edition
 
-Use the two section outlines extracted in the Guide. Make a comparison of the current subject-page outline and the 2020 PDF outline, identifying the section-number changes without assuming which edition your school uses. Ask the school/cooperating teacher which exact edition applies; if you cannot confirm it, record “to confirm.” Use the already extracted Paper 01/Paper 02 facts only as facts about the 2020 PDF, and list the assessment details that still need confirmation for your class. Do not search through the full syllabus yourself.
+Use the two section outlines extracted in the Guide. Make a comparison of the current subject-page outline and the repository-listed CXC 30/G/SYLL 17 PDF outline, identifying the section-number changes without assuming which edition your school uses. If you are still not placed, record school adoption as “to confirm after placement”; once placed, confirm the applicable edition with the school/cooperating teacher. Use the already extracted Paper 01/Paper 02 facts only as facts about CXC 30/G/SYLL 17, and list the assessment details that still need confirmation for your class. Do not search through the full syllabus yourself.
 
 | Source snapshot | Section outline evidence | What the comparison establishes | What remains unverified |
 |---|---|---|---|
@@ -133,9 +135,9 @@ Then submit this evidence table using only the extracted 2020 PDF details. SBA m
 | Paper 02: 2 hours; four compulsory structured questions; profile marks 35/30/25 | Assessment structure in CXC 30/G/SYLL 17 | “Format of the Examinations” in the linked PDF | Adopted edition and any current changes |
 | PDF contents include SBA guidelines and Paper 032 for private candidates | Those components are named in the 2020 document | Contents and examination-format text in the linked PDF | Exact current candidate route and instructions |
 
-Submit both tables in chat. I will check whether the version distinction and source limits are represented accurately, not whether you found unprovided details in a long document.
+Reply in this chat with both completed tables; no separate file is required. I will check whether the version distinction and source limits are represented accurately, not whether you found unprovided details in a long document.
 
-**Self-check:** Is each outline attributed to the right source snapshot? Are adoption and current assessment rules marked unresolved when they are not confirmed?
+**Self-check:** Before replying, check whether each outline is attributed to the right source snapshot and whether adoption and current assessment rules are marked unresolved when they are not confirmed. You do not need to send separate answers to the self-check.
 
 ### Practice 3: Compare coverage and set priorities
 
@@ -154,15 +156,15 @@ Rank three preparation priorities using source evidence or a practicum assignmen
 | 2 |  |  |  |
 | 3 |  |  |  |
 
-Submit the comparison and priority tables in chat; I will check the transfer reasoning and identify unsupported links between topics. If your priority depends on an unverified syllabus or practicum assignment, label it “to confirm.”
+Reply in this chat with the completed comparison and priority tables; no separate file is required. I will check the transfer reasoning and identify unsupported links between topics. If your priority depends on an unverified syllabus or practicum assignment, label it “to confirm.”
 
-**Self-check:** Does each comparison cite both sources where applicable? Are three priorities supported by evidence rather than familiarity alone?
+**Self-check:** Before replying, check whether each comparison cites both sources where applicable and whether all three priorities are supported by evidence rather than familiarity alone. You do not need to send separate answers to the self-check.
 
 ## 5. Gate rubric
 
 ### Gate task (production required)
 
-Submit the NSC map based on the extracted unit list, the comparison of the two CXC section outlines, a precise adopted-edition confirmation or “to confirm” source-gap record, the 2020 PDF assessment-evidence table, at least two evidence-backed comparisons, and three evidence-backed preparation priorities. You may send the work in multiple chat messages; keep the provided source locator beside each claim and correct any extract you find inaccurate. No separate file is required. I will evaluate your map, source judgments, and reasoning against the rubric below, then give criterion-specific feedback.
+Reply in this chat, in one or more messages, with the NSC map based on the extracted unit list, the comparison of the two CXC section outlines, a precise adopted-edition confirmation or “to confirm” source-gap record, the 2020 PDF assessment-evidence table, at least two evidence-backed comparisons, and three evidence-backed preparation priorities. Keep the provided source locator beside each claim and correct any extract you find inaccurate. No separate file is required. I will evaluate your map, source judgments, and reasoning against the rubric below, then give criterion-specific feedback.
 
 ### Rubric (criterion-referenced)
 
@@ -187,4 +189,5 @@ Score each criterion 0–2: **0 = not shown, 1 = partly shown, 2 = clearly met.*
 1. **[National Standards Curriculum Guide: Information Technology, Grades 7–9](https://pep.moey.gov.jm/wp-content/uploads/2020/09/MOE-_NSC_INFORMATION-TECHNOLOGY_Grades-7-9-Jan-2020.pdf)** — Jamaica Ministry of Education, 2018 guide; source for NSC units, objectives, and scope and sequence. *verify this link is live and current*
 2. **[CXC Syllabuses and Standards repository](https://www.cxc.org/syllabus-downloads)** — CXC’s central repository for current syllabus documents; use it to identify the IT document and then confirm school adoption. *verify this link is live and current*
 3. **[CXC Information Technology subject page](https://www.cxc.org/subject/information-technology-csec)** — CXC’s IT subject overview; compare its section outline with the exact document selected for mapping. *verify this link is live and current*
-4. **[CSEC Information Technology syllabus, CXC 30/G/SYLL 17](https://www.cxc.org/wp-content/uploads/2018/11/CSEC-Information-Technology-Syllabus.pdf)** — CXC document marked effective from May–June 2020; included as the prior edition cited in Stage 001, not assumed to be the school’s current adopted copy. *verify this link is live and current*
+4. **[CSEC Information Technology syllabus, CXC 30/G/SYLL 17](https://www.cxc.org/wp-content/uploads/2018/11/CSEC-Information-Technology-Syllabus.pdf)** — CXC document marked effective from May–June 2020; its identifier and effective period match the current repository listing. *verify this link is live and current*
+5. **[CSEC Information Technology syllabus, Revised 2017](https://www.cxc.org/wp-content/uploads/2018/11/CSEC-INFORMATION-TECHNOLOGY-SYLLABUS-Revised-2017.pdf)** — PDF currently linked from CXC’s syllabus repository; its title page identifies it as CXC 30/G/SYLL 17, effective May–June 2020. *verify this link is live and current*

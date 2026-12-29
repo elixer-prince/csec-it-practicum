@@ -7,6 +7,21 @@ or `[system]`; never rewrite earlier entries.
 -->
 # Changelog
 
+## [system] 2026-12-29T18:52:37Z — Apply explicit submission-channel requirements
+- **What changed:** Aligned the active Stage 002 warm-up, Quick Win, guide review, practice assignments, self-checks, and gate with the updated learning-engine instructions by stating the chat action, that no separate file is required, and how the work will be reviewed.
+- **Why:** The updated skill requires each activity to make the submission channel and coach response explicit, rather than relying on a general submission note or an implied chat default.
+- **Preserved:** Completed Stage 001 and its gate result, Stage 002 checklist state, all learner progress entries, the roadmap, and prior changelog entries.
+
+## [system] 2026-12-29T18:35:31Z — Clarify submission channels
+- **What changed:** Updated the learning-engine skill and stage template to require an explicit submission channel, defaulting to a reply in the current chat and stating when no separate file is needed. Clarified the active Stage 002 prerequisite note accordingly.
+- **Why:** The earlier phrase “send a short note” did not make clear whether the learner should reply in chat or create a separate artifact.
+- **Preserved:** `PROGRESS.md`, completed Stage 001, existing stage history, and Stage 002's checklist state remain unchanged.
+
+## [roadmap] 2026-12-29T07:14:52Z — Separate home context from placement curriculum
+- **What changed:** Revised the roadmap to leave the practicum’s NSC jurisdiction and syllabus adoption unconfirmed until placement; clarified that the Jamaica NSC guide is a candidate/example only. Updated active Stage 002 with CXC’s repository-listed “Revised 2017” IT PDF, which carries identifier CXC 30/G/SYLL 17 and a May–June 2020 effective period, and clarified that no separate later CSEC IT syllabus or second 2020 edition was found in the repository check.
+- **Why:** The learner is not placed yet and clarified that Jamaica is their home context, not evidence of which NSC the placement will use. The repository document’s identifier and effective period resolve the apparent possibility of two different 2020 syllabus editions without establishing school adoption.
+- **Preserved:** Completed Stage 001 and its gate result, all existing progress rows and changelog entries, and Stage 002’s activity state; the Quick Win remains unchecked until the learner submits the complete note.
+
 ## [system] 2026-12-29T05:38:03Z — Align workspace with updated learning-engine rules
 - **What changed:** Added root `AGENTS.md` guidance for this learning workspace; clarified that `PROGRESS.md` records learner events going forward; added extracted official curriculum evidence to active Stage 002 and revised its tasks to have the learner validate and interpret that evidence rather than mine full source documents.
 - **Why:** The updated `learning-engine` skill requires a workspace entry point for agents, separates infrastructure history from learner events, and requires source findings to be extracted and presented before learner verification.
