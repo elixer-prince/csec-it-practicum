@@ -1,8 +1,8 @@
 {
   "skills": {
     "learning-engine": {
-      "commit": "aeea4ba5003d887ddbd9e6b3e005b75eeb98285b",
-      "computedHash": "f81a876124b2640ec0d3d2886bb17350c40eee39a5ae8d438be988fb0230f0aa",
+      "commit": "603b19000657a4d9527ae5b89107808e645a19ec",
+      "computedHash": "5f791dd6df2308219a56c71801e769971d752c676c191522789b99689eb5b457",
       "skillPath": "personal/learning-engine/SKILL.md",
       "source": "elixer-prince/skills",
       "sourceType": "github"

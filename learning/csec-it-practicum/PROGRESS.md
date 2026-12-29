@@ -1,7 +1,9 @@
 <!--
-PROGRESS.md — append-only ledger for practicum preparation.
-What it is for: dated stage attempts, placement evidence, results, and feedback.
-How it changes: APPEND ONLY. Never rewrite or delete an earlier entry.
+PROGRESS.md — append-only record of learner events for practicum preparation.
+What it is for: stage completions, gate attempts and results, and remediation
+insertions. Infrastructure and plan changes belong in CHANGELOG.md.
+How it changes: APPEND ONLY. Never rewrite or delete an earlier entry. Keep
+legacy entries verbatim; apply the learner-events-only rule going forward.
 -->
 # Progress ledger: CSEC IT Practicum Preparation
 

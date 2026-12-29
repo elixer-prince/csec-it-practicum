@@ -1,10 +1,16 @@
 <!--
-CHANGELOG.md — append-only record of structural changes to this learning system.
-What it is for: initial creation, roadmap refreshes, remediation, and confirmed
-re-scopes, including what was preserved.
-How it changes: append only; do not rewrite earlier entries.
+CHANGELOG.md — append-only record of plan and system changes.
+What it is for: roadmap refreshes, remediation, re-scopes, skill and template
+updates, file moves, and other system changes, including what was preserved.
+How it changes: add newest-first UTC entries tagged `[roadmap]`, `[backfill]`,
+or `[system]`; never rewrite earlier entries.
 -->
 # Changelog
+
+## [system] 2026-12-29T05:38:03Z — Align workspace with updated learning-engine rules
+- **What changed:** Added root `AGENTS.md` guidance for this learning workspace; clarified that `PROGRESS.md` records learner events going forward; added extracted official curriculum evidence to active Stage 002 and revised its tasks to have the learner validate and interpret that evidence rather than mine full source documents.
+- **Why:** The updated `learning-engine` skill requires a workspace entry point for agents, separates infrastructure history from learner events, and requires source findings to be extracted and presented before learner verification.
+- **Preserved:** Completed Stage 001, all existing `PROGRESS.md` rows, prior changelog entries, and the roadmap’s goal and stage sequence. No workspace-level README exists, so the project README was left unchanged.
 
 ## 2026-12-29T04:03:09Z — Remove redundant compatibility symlinks
 - **What changed:** Removed the root-level Stage 001 and Stage 002 symlinks and the `stages/` aliases for `PROGRESS.md` and `CHANGELOG.md`. Corrected Stage 001's relative links to the root-level records; the sole stage packet copies remain under `stages/`.
