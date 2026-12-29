@@ -14,11 +14,11 @@ How it changes: generated when active. Completed stage files are preserved.
 
 Here, **NSC** means Jamaica’s National Standards Curriculum; **CSEC IT** means the Information Technology syllabus for the Caribbean Secondary Education Certificate; **CXC** means the Caribbean Examinations Council, which publishes the CSEC syllabus.
 
-**Warm-up retrieval (2–3 minutes, spaced review):** There is no previous stage and no curriculum knowledge is required. Read this model first: `Official heading: Section 5 — Spreadsheets | What I can say so far: this is a CSEC IT section title | What I still need to check: what students must do`. Now write one question you would ask the syllabus about that heading. “Not sure yet” is a complete, acceptable starting point; this is not scored.
+**First-look warm-up (2–3 minutes; no prior knowledge needed):** This is Stage 001, so there is nothing from an earlier stage to review. Look at the official CSEC syllabus heading `Section 5 — Spreadsheets`. For example, you could ask: “What spreadsheet tasks should students learn to do?” Write one question of your own, or use that example. If you cannot think of one yet, write “Not sure yet.” This is practice, not a test, and it is not scored.
 
 **The win (remaining 7–10 minutes, producing a visible result):** Without opening another file or searching the web, complete this line: `NSC Grade 7, Term 1, Unit 2 (printed p. 9): Foundation of Hardware and Software. I need to find out: ______.` The heading is already verified; you are not being asked to know its topic details yet. Reply with the completed line in chat; no separate document, page layout, or file is needed.
 
-**Done when:** You have one question attached to the supplied heading. No internet access or syllabus lookup is needed for this quick win.
+**Done when:** Your warm-up response is one question about “Section 5 — Spreadsheets” (or “Not sure yet”), and you have completed the NSC line above. No internet access or syllabus lookup is needed for this quick win.
 
 ## 2. Prerequisite retrieval check
 

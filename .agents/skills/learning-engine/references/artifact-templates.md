@@ -99,7 +99,7 @@ Events to log: `Placement confirmation`, `Gate attempt — fail`, `Gate attempt 
 
 ## STAGE-XXX.md
 
-Use zero-padded 3-digit IDs (`STAGE-001.md`). Generate one active stage at a time. Section order is fixed: Quick Win → prerequisite retrieval check → guide → practice → gate rubric. The Quick Win opens with the warm-up retrieval.
+Use zero-padded 3-digit IDs (`STAGE-001.md`). Generate one active stage at a time. Section order is fixed: Quick Win → prerequisite retrieval check → guide → practice → gate rubric. The Quick Win opens with a warm-up; use retrieval only when the learner has already encountered the material.
 
 ```markdown
 <!--
@@ -119,7 +119,7 @@ inserted (see CHANGELOG.md) rather than editing history.
 
 ## 1. Quick Win (5–15 minutes)
 
-**Warm-up retrieval (2–3 minutes, spaced review):** <2–3 recall/apply prompts from the previous stage; for STAGE-001, only from prerequisites the learner has evidenced or the completed diagnostic. If nothing has been taught or evidenced yet, say no prior knowledge is required, show a tiny model/orientation, and invite a low-stakes attempt where "not sure" is acceptable; do not score this as failure.>
+**For STAGE-001 with no demonstrated prior knowledge, use a first-look warm-up (2–3 minutes; no prior knowledge needed), not a retrieval or spaced-review label:** <Say there is no earlier stage to review. Show a tiny model, give one concrete prompt (include a sample response where helpful), and say the attempt is practice, not scored; accept "not sure yet." If relevant prior knowledge has been demonstrated, a brief retrieval may use only that material. For every later stage, label the warm-up retrieval and use prompts from earlier stages.>
 **The win (remaining minutes, producing a visible result):** <one small production task and what visible result to keep. For STAGE-001, make this a scaffolded first slice rather than a polished end-goal deliverable.>
 **Done when:** <observable result>
 

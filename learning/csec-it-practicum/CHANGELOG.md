@@ -25,3 +25,8 @@ How it changes: append only; do not rewrite earlier entries.
 - **What changed:** Aligned Stage 003’s gate summary and Bloom focus, linked Stage 001 practice to the learner’s preliminary topic notes, clarified the notes as unverified, and completed glossary coverage for specialized terms used in the roadmap.
 - **Why:** The roadmap should reflect increasing cognitive demand, and learner-reported topics should be verified against official sources rather than treated as curriculum facts.
 - **Preserved:** All prior progress entries and the learner’s original notes in `learning/stages/001/Quick-Win.md` remain unchanged; no completed stage or gate result existed.
+
+## 2026-12-28 — Clarify the Stage 001 warm-up
+- **What changed:** Replaced the Stage 001 “retrieval/spaced review” label with a first-look warm-up that includes an explicit sample question and clarified both Quick Win outputs; updated the learning-engine skill, template, and learning-science reference to reserve retrieval language for previously encountered material.
+- **Why:** Stage 001 has no earlier stage to review, and its learner has not yet been taught the curriculum content. The first attempt should be concrete, unscored, and clearly distinguished from spaced retrieval.
+- **Preserved:** The Stage 001 goal, practice, gate, and all prior progress and changelog entries remain unchanged.

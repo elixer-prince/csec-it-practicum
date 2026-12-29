@@ -7,7 +7,7 @@ This is a concise reference for the rules in `SKILL.md` — not a literature rev
 | Constraint in the skill | Converging evidence | What it means in practice |
 |---|---|---|
 | Production over recognition at every gate | Testing effect / retrieval practice: Roediger & Karpicke (2006); Karpicke & Blunt (2011); Dunlosky et al. (2013) | Retrieving and producing information strengthens durable, flexible memory more than re-reading or recognizing the right option. Gates ask for explanation, application, performance, or an artifact — never multiple choice or true/false. |
-| Spaced review opens each stage | Spacing effect: Cepeda et al. (2006); Dunlosky et al. (2013) | Recalling material after a delay, rather than immediately after study, improves long-term retention. Each new stage opens with a short retrieval from an earlier stage. |
+| Spaced review opens each later stage | Spacing effect: Cepeda et al. (2006); Dunlosky et al. (2013) | Recalling material after a delay, rather than immediately after study, improves long-term retention. Stages after Stage 1 open with a short retrieval from an earlier stage; Stage 1 uses a first-look orientation if there is no demonstrated prior knowledge. |
 | Interleaving where the domain allows | Rohrer & Taylor (2007); Rohrer, Dedrick & Stershic (2015) | Mixing related problem types or sub-skills during practice improves the learner's ability to choose the right approach later, even though it feels harder and slower at first. Block briefly when safety or form demands it, then interleave. |
 | Deliberate practice structure | Ericsson, Krampe & Tesch-Römer (1993); Hattie & Timperley (2007) | Improvement comes from specific tasks at the edge of ability with timely, actionable feedback and repetition — not from time-on-task alone. Design practice tasks with clear targets and self-check criteria. |
 | Mastery learning with corrective loops | Bloom (1968); Kulik, Kulik & Bangert-Drowns (1990); Hattie & Timperley (2007) | Learners who must reach a criterion, receive corrective feedback, and retry before moving on outperform those moved on by time or norm. Gates are criterion-referenced with a pass threshold and a retry path. |
@@ -27,7 +27,7 @@ The testing effect is one of the most replicated findings in learning research: 
 
 Distributed practice beats massed practice for retention, and the optimal gap grows with the desired retention interval (Cepeda et al., 2006). Revisiting earlier material at the start of each new stage turns spacing into a built-in routine rather than an afterthought.
 
-**In this skill:** every stage opens with a short closed-book warm-up retrieval from a previous stage (prerequisites for Stage 1).
+**In this skill:** every stage after Stage 1 opens with a short closed-book warm-up retrieval from a previous stage. Stage 1 uses retrieval only for demonstrated prior knowledge; otherwise, it starts with a model and a low-stakes first-look prompt.
 
 ### Interleaving
 
