@@ -7,26 +7,46 @@ How it changes: append only; do not rewrite earlier entries.
 # Changelog
 
 ## 2026-12-28 — Initial setup
-- **What changed:** Created `ROADMAP.md`, `PROGRESS.md`, `CHANGELOG.md`, and the active `STAGE-001.md` syllabus-mapping packet.
+- **What changed:** Created [ROADMAP.md](ROADMAP.md), [PROGRESS.md](PROGRESS.md), [CHANGELOG.md](CHANGELOG.md), and the active [STAGE-001.md](STAGE-001.md) syllabus-mapping packet.
 - **Why:** Establish a mastery-gated, evidence-based preparation path for teaching NSC IT Grades 7–9 and CSEC IT Grades 10–11.
 - **Preserved:** No prior learning-system files, stage results, or progress entries existed; intake evidence and the declined diagnostic are recorded without inferring mastery.
 
 ## 2026-12-28 — Correct Stage 001 starting assumptions
-- **What changed:** Reworked the Stage 001 warm-up and prerequisite check to use the stated practicum scope and official syllabus documents instead of assumed topic recall; corrected the roadmap to distinguish a reported classroom observation from unverified examples.
+- **What changed:** Reworked the [STAGE-001.md](STAGE-001.md) warm-up and prerequisite check to use the stated practicum scope and official syllabus documents instead of assumed topic recall; corrected the [ROADMAP.md](ROADMAP.md) to distinguish a reported classroom observation from unverified examples.
 - **Why:** The learner clarified that they do not know which topics belong to each curriculum and that earlier topic examples came from the coach, not from their own curriculum knowledge.
 - **Preserved:** The syllabus-mapping goal, later practice and gate, existing progress ledger, and unrelated pre-existing workspace changes remain unchanged.
 
 ## 2026-12-28 — Align practicum stages with the updated learning-engine guide
-- **What changed:** Re-scoped active Stage 001 to a small, modeled source-reading task with direct source landmarks and a chat-ready gate template; moved the full-syllabus map into a new Stage 002 roadmap row and shifted only the unstarted future stage IDs. Added required unfamiliar-topic tracking and glossary terms.
+- **What changed:** Re-scoped active [STAGE-001.md](STAGE-001.md) to a small, modeled source-reading task with direct source landmarks and a chat-ready gate template; moved the full-syllabus map into a new Stage 002 [ROADMAP.md](ROADMAP.md) row and shifted only the unstarted future stage IDs. Added required unfamiliar-topic tracking and glossary terms.
 - **Why:** The updated guide requires a low-stakes, scaffolded Stage 1, a gate limited to taught foundations, plain-language explanations, and complete copy-ready structures instead of asking the learner to invent a layout or hunt for instructions.
 - **Preserved:** No completed stages or gate results existed; prior ledger entries, skill-file edits, and unrelated workspace changes remain unchanged. Only the active Stage 001 and future roadmap were revised.
 
 ## 2026-12-28 — Reconcile roadmap and learner notes
-- **What changed:** Aligned Stage 003’s gate summary and Bloom focus, linked Stage 001 practice to the learner’s preliminary topic notes, clarified the notes as unverified, and completed glossary coverage for specialized terms used in the roadmap.
+- **What changed:** Aligned Stage 003’s gate summary and Bloom focus, linked [STAGE-001.md](STAGE-001.md) practice to the learner’s preliminary topic notes, clarified the notes as unverified, and completed glossary coverage for specialized terms used in the roadmap.
 - **Why:** The roadmap should reflect increasing cognitive demand, and learner-reported topics should be verified against official sources rather than treated as curriculum facts.
-- **Preserved:** All prior progress entries and the learner’s original notes in `learning/stages/001/Quick-Win.md` remain unchanged; no completed stage or gate result existed.
+- **Preserved:** All prior progress entries and the learner’s original notes in [Quick-Win.md](../stages/001/Quick-Win.md) remain unchanged; no completed stage or gate result existed.
 
 ## 2026-12-28 — Clarify the Stage 001 warm-up
-- **What changed:** Replaced the Stage 001 “retrieval/spaced review” label with a first-look warm-up that includes an explicit sample question and clarified both Quick Win outputs; updated the learning-engine skill, template, and learning-science reference to reserve retrieval language for previously encountered material.
+- **What changed:** Replaced the [STAGE-001.md](STAGE-001.md) “retrieval/spaced review” label with a first-look warm-up that includes an explicit sample question and clarified both Quick Win outputs; updated the learning-engine skill, template, and learning-science reference to reserve retrieval language for previously encountered material.
 - **Why:** Stage 001 has no earlier stage to review, and its learner has not yet been taught the curriculum content. The first attempt should be concrete, unscored, and clearly distinguished from spaced retrieval.
 - **Preserved:** The Stage 001 goal, practice, gate, and all prior progress and changelog entries remain unchanged.
+
+## 2026-12-28 — Align artifact links and references
+- **What changed:** Added source links to [ROADMAP.md](ROADMAP.md), quick links and a complete References list to [STAGE-001.md](STAGE-001.md), clickable learning-file references in [PROGRESS.md](PROGRESS.md), and glossary definitions for missing technical and teaching terms in [GLOSSARY.md](GLOSSARY.md). Updated this changelog’s file references to open directly.
+- **Why:** Make curriculum sources and sibling learning-system artifacts directly accessible, and align the active stage and glossary with the artifact conventions.
+- **Preserved:** Existing progress events, gate results, stage content, and skill files were not otherwise changed.
+
+## 2026-12-28 — Align practicum artifacts with updated learning-engine requirements
+- **What changed:** Updated [ROADMAP.md](ROADMAP.md) to align its primary domain branch with the active source-analysis gate and clarify the missing preliminary-note artifact. Updated [STAGE-001.md](STAGE-001.md) with a linked, initially unchecked activity checklist, separate warm-up and production headings, explicit submission handoffs, task-specific practice headings, in-context explanations, and the required resource freshness note; removed the separate resource quick-links index. Added relevant terms to [GLOSSARY.md](GLOSSARY.md).
+- **Why:** Reconcile the active learning system with the current skill’s stage structure, state tracking, branch alignment, source/link, and first-use explanation requirements.
+- **Preserved:** All earlier [PROGRESS.md](PROGRESS.md) and [CHANGELOG.md](CHANGELOG.md) entries, gate results, unrelated workspace changes, and the removed `learning/stages/001/Quick-Win.md` file state remain unchanged. No activity completion or mastery was inferred; new Stage 001 checkboxes start unchecked.
+
+## 2026-12-28 — Fix Stage 001 learner-order and checklist structure
+- **What changed:** Nested the activity checkboxes under their section labels, moved the worked example into the prerequisite check before the learner task, scoped the CSEC section discussion to the current source task, removed the separate resource list while retaining in-context source links and the complete References list, and clarified cross-device progress availability in [STAGE-001.md](STAGE-001.md).
+- **Why:** Follow the updated learning-engine conventions for hierarchical saved activity state, no forward dependencies, and contextual resource links.
+- **Preserved:** The confirmed warm-up and Quick Win completion state, all existing progress entries and gate results, and the existing stage content outside these alignment fixes.
+
+## 2026-12-28 — Record Stage 001 gate pass and open Stage 002
+- **What changed:** Recorded the learner's Stage 001 gate result (8/8) in [PROGRESS.md](PROGRESS.md), marked Stage 001 complete in [STAGE-001.md](STAGE-001.md) and [ROADMAP.md](ROADMAP.md), and created the active [STAGE-002.md](STAGE-002.md) syllabus-mapping packet.
+- **Why:** The submitted NSC and CSEC entries meet all four Stage 001 rubric criteria; the roadmap's next step is a source-backed map of both curricula.
+- **Preserved:** Earlier progress and changelog entries, source wording and locations as reported, and unrelated workspace changes. The CSEC objective's exact page remains unrecorded; Section 5 is retained as its locator.
