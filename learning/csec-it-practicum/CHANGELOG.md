@@ -6,6 +6,16 @@ How it changes: append only; do not rewrite earlier entries.
 -->
 # Changelog
 
+## 2026-12-29T04:03:09Z — Remove redundant compatibility symlinks
+- **What changed:** Removed the root-level Stage 001 and Stage 002 symlinks and the `stages/` aliases for `PROGRESS.md` and `CHANGELOG.md`. Corrected Stage 001's relative links to the root-level records; the sole stage packet copies remain under `stages/`.
+- **Why:** The symlinks added duplicate paths without preserving anything unavailable through the canonical locations, making file ownership and links less clear.
+- **Preserved:** Stage 001's instructional content and gate result, all prior progress rows and changelog entries, and unrelated workspace changes. Only Stage 001's necessary relative links changed.
+
+## 2026-12-29T03:59:26Z — Align practicum files with current learning-engine conventions
+- **What changed:** Moved both stage packets into `stages/` while preserving Stage 001's content byte-for-byte; retained root-level symlinks so earlier links continue to resolve. Rebuilt active Stage 002's checklist and five-part flow, added its Quick Win and prerequisite check, current-source verification, current-resource links and search queries, a complete References list, and Bloom-tagged gate rubric. Updated roadmap stage links and recorded the CSEC edition discrepancy; added glossary terms.
+- **Why:** The active packet and file layout did not yet meet the updated artifact, activity-state, source freshness, and rubric requirements. CXC's current subject page and the Stage 001 2020 PDF use different spreadsheet section numbers, so the active map must verify the exact edition rather than assume one.
+- **Preserved:** Stage 001's completed content and gate result, all earlier progress-ledger rows and changelog entries, learner intake evidence, and unrelated workspace changes. Only the active Stage 002 and future roadmap details were revised.
+
 ## 2026-12-28 — Initial setup
 - **What changed:** Created [ROADMAP.md](ROADMAP.md), [PROGRESS.md](PROGRESS.md), [CHANGELOG.md](CHANGELOG.md), and the active [STAGE-001.md](STAGE-001.md) syllabus-mapping packet.
 - **Why:** Establish a mastery-gated, evidence-based preparation path for teaching NSC IT Grades 7–9 and CSEC IT Grades 10–11.

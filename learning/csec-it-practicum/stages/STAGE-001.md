@@ -3,7 +3,7 @@ STAGE-001.md — the stage packet for Stage 1: Decode a Syllabus Entry.
 What it is for: learn to read and explain one source-checked entry from each curriculum.
 How it changes: generated when active. Completed stage files are preserved
 unchanged. If a prerequisite fails, a remediation stage is inserted (see
-[CHANGELOG.md](CHANGELOG.md)) rather than editing history.
+[CHANGELOG.md](../CHANGELOG.md)) rather than editing history.
 -->
 # Stage 001 — Decode a Syllabus Entry
 
@@ -152,9 +152,9 @@ A criterion-referenced rubric scores your work against stated criteria, not agai
 
 ### Gate result
 
-**Passed — 2026-12-28: 8/8 (100%).** The submitted NSC and CSEC entries each include a source location, a distinct plain-language explanation, and an unresolved question. The NSC source is printed page 9; the CSEC source is Section 5 (exact page not recorded). The gate result is recorded in [PROGRESS.md](PROGRESS.md), and the next active stage is [STAGE-002.md](STAGE-002.md).
+**Passed — 2026-12-28: 8/8 (100%).** The submitted NSC and CSEC entries each include a source location, a distinct plain-language explanation, and an unresolved question. The NSC source is printed page 9; the CSEC source is Section 5 (exact page not recorded). The gate result is recorded in [PROGRESS.md](../PROGRESS.md), and the next active stage is [STAGE-002.md](STAGE-002.md).
 
-**On fail:** receive targeted feedback for each unmet criterion and a retry task; append the attempt to [PROGRESS.md](PROGRESS.md); do not generate the next stage yet.
+**On fail:** receive targeted feedback for each unmet criterion and a retry task; append the attempt to [PROGRESS.md](../PROGRESS.md); do not generate the next stage yet.
 
 ## References
 

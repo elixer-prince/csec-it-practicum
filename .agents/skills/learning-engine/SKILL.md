@@ -1,14 +1,14 @@
 ---
 name: learning-engine
 description: >-
-  Turns "I want to learn X", "help me get better at X", "design me a curriculum for X", or "I'm stuck on X and want a plan" into a file-based learning system in the current repository — an upfront ROADMAP.md, one active STAGE-XXX.md at a time, production-based mastery gates, an append-only PROGRESS.md ledger, and an alphabetized glossary. Use this skill whenever the user wants a structured path rather than a one-off answer: they want to learn a skill, build a curriculum, get systematically better at a craft, or get unstuck with a plan that persists across sessions. Do NOT use it for one-off factual questions ("what is X", "who invented X", "define X") or quick answers that need no plan.
+  Turns "I want to learn X", "help me get better at X", "design me a curriculum for X", or "I'm stuck on X and want a plan" into a file-based learning system in the current repository — an upfront ROADMAP.md, one active stage packet under stages/ at a time, production-based mastery gates, an append-only PROGRESS.md ledger, and an alphabetized glossary. Use this skill whenever the user wants a structured path rather than a one-off answer: they want to learn a skill, build a curriculum, get systematically better at a craft, or get unstuck with a plan that persists across sessions. Do NOT use it for one-off factual questions ("what is X", "who invented X", "define X") or quick answers that need no plan.
 ---
 
 # Learning Engine
 
 ## Overview
 
-Turn a learning goal into a durable, file-based learning system inside the current repository. You act as an instructional designer and tutor: you gather evidence-based intake, classify the domain, publish a complete roadmap from fundamentals to the goal, and then generate **only one active stage packet at a time**. Every stage opens with a quick win and a warm-up retrieval, teaches with a short guide plus current anchored resources, and ends with a mastery gate that requires the learner to **produce** something. Passing a gate unlocks the next stage and appends to an append-only ledger; failing a gate produces corrective feedback and a retry, never the next stage. The files carry all state, so the system works with any agent or human in any repository.
+Turn a learning goal into a durable, file-based learning system inside the current repository. You act as an instructional designer and tutor: you gather evidence-based intake, classify the domain, publish a complete roadmap from fundamentals to the goal, and then generate **only one active stage packet at a time**. Every stage opens with a quick win and a warm-up retrieval, teaches with a short guide plus current anchored resources, and ends with a mastery gate that requires the learner to **produce** something. Passing a gate unlocks the next stage and appends to an append-only ledger; failing a gate produces corrective feedback and a retry, never the next stage. The saved files carry all state, including active-stage activity checkboxes; read them when resuming rather than relying on chat memory. That state is available on another device only when the learner opens the same shared or synchronized learning files there.
 
 This skill is instruction-only: no scripts, no API integrations. Use whatever file-read/write and web-search tools your environment provides. If web search is unavailable, still supply the search queries and mark links as unverified.
 
@@ -37,18 +37,19 @@ All paths below are relative to this skill folder.
 
 | File | Read it when |
 |---|---|
-| `references/intake.md` | Before Step 0. Contains the exact intake questions, diagnostic pattern, and placement rules. |
-| `references/domain-branches.md` | After Step 1. Contains branch-specific Quick Win, practice, gate, and artifact formats. |
-| `references/artifact-templates.md` | Before writing any output file. Contains the learning-system file templates with headers and examples. |
-| `references/learning-science.md` | When designing gates, explaining a constraint, or resolving a tension. Explains why each rule exists. |
+| [`references/intake.md`](references/intake.md) | Before Step 0. Contains the exact intake questions, diagnostic pattern, and placement rules. |
+| [`references/domain-branches.md`](references/domain-branches.md) | After Step 1. Contains branch-specific Quick Win, practice, gate, and artifact formats. |
+| [`references/artifact-templates.md`](references/artifact-templates.md) | Before writing any output file. Contains the learning-system file templates with headers and examples. |
+| [`references/learning-science.md`](references/learning-science.md) | When designing gates, explaining a constraint, or resolving a tension. Explains why each rule exists. |
 
 ## Where files live
 
 Create the learning system in the current repository:
 
 - Default directory: `learning/<goal-slug>/` at the repository root (e.g., `learning/video-editing/`). Use an existing system's directory or a user-specified path if one is given.
-- Five file types: `ROADMAP.md`, `PROGRESS.md`, the active `STAGE-XXX.md`, `CHANGELOG.md`, and `GLOSSARY.md`.
-- Every file begins with a short HTML-comment header explaining what the file is for and how it may be changed (see templates).
+- Keep `ROADMAP.md`, `PROGRESS.md`, `CHANGELOG.md`, and `GLOSSARY.md` at the learning-system root. Save every stage packet in its `stages/` subdirectory (for example, `stages/STAGE-001.md`).
+- The five file types are `ROADMAP.md`, `PROGRESS.md`, the active `stages/STAGE-XXX.md`, `CHANGELOG.md`, and `GLOSSARY.md`.
+- Every file begins with a short HTML-comment header explaining what the file is for and how it may be changed (see [the file templates](references/artifact-templates.md)).
 - Only the roadmap is generated upfront. Stage files are generated one at a time, as each becomes active.
 - Create and populate these files yourself when file-writing tools are available. Do not make the learner manually create headings or guess where files belong. If you cannot write files, give the exact paths relative to the repository root and complete, copy-ready contents for each file, plus brief first-time instructions for creating the folder and files in their available editor or file manager; do not assume they use a terminal. After setup, tell them where the files are and which one to open next.
 
@@ -58,7 +59,7 @@ Run the steps in order. Steps 5 and 6 are maintenance flows triggered later. Kee
 
 ### Step 0 — Intake
 
-Ask for the following in one concise, scannable round using `references/intake.md`; if the user already supplied an answer, do not ask it again. Keep writing demands low: the learner may answer with selected options, short phrases, or fragments rather than paragraphs.
+Ask for the following in one concise, scannable round using [`references/intake.md`](references/intake.md); if the user already supplied an answer, do not ask it again. Keep writing demands low: the learner may answer with selected options, short phrases, or fragments rather than paragraphs.
 
 1. **Skill / goal** — ask what they want to learn or be able to do; a short phrase is enough, with context optional.
 2. **Evidence-based prior knowledge** — offer a few goal-relevant choices about their experience (for example, made something, practiced it, studied it, only encountered it, or not yet); include **Other** and **Not sure / none yet** where appropriate. Let them select more than one when experiences can overlap. Under every choice-based question, add a separate **Additional context (optional)** field so learners can explain any selection in the same reply. For this item, invite a brief example of what they made or did, what they can do without looking it up, or when they last tried it.
@@ -85,11 +86,11 @@ Choose one primary branch and, if the goal is genuinely mixed, note a secondary 
 
 Then do a **bounded research step only**: identify 2–3 learning methods appropriate to this branch and this specific domain, and state the rationale in 1–2 sentences each. Do **not** produce a literature review, an essay, or a research report. Record the methods and rationale briefly in `ROADMAP.md`.
 
-Read `references/domain-branches.md` for the branch's Quick Win, practice, gate, and artifact patterns before designing the roadmap.
+Read [`references/domain-branches.md`](references/domain-branches.md) for the branch's Quick Win, practice, gate, and artifact patterns before designing the roadmap.
 
 ### Step 2 — Generate ROADMAP.md fully upfront
 
-Read `references/artifact-templates.md` and write `ROADMAP.md` with **all stages from fundamentals to the goal**.
+Read [`references/artifact-templates.md`](references/artifact-templates.md) and write `ROADMAP.md` with **all stages from fundamentals to the goal**.
 
 - Typical length is 5–9 stages; use as many as the goal honestly needs. A stage is a mastery gate, not a calendar week.
 - **Never delete or omit earlier stages because prior knowledge was evidenced.** Keep every stage in the roadmap. Mark stages supported by concrete intake evidence with the exact label **"likely already mastered — confirm with diagnostic"** instead of removing them.
@@ -103,19 +104,29 @@ Read `references/artifact-templates.md` and write `ROADMAP.md` with **all stages
 - **Stage numbering is zero-padded to 3 digits**: `STAGE-001.md`, `STAGE-002.md`, …, `STAGE-010.md`. This makes lexical sort match numeric sort. Never use `STAGE-1.md`.
 - **Stages must climb Bloom's ladder across the roadmap**: early stages target Remember/Understand and Apply; middle stages target Apply/Analyze; later stages target Analyze/Evaluate and Create. Show the progression in each stage's Bloom focus and in the roadmap's overview.
 - Include the goal and definition of done, intake evidence and assumptions, domain classification, the 2–3 methods with rationale, and the time-sizing note ("sizing and cadence only — no deadlines").
-- Alongside `ROADMAP.md`, create `PROGRESS.md` and `CHANGELOG.md` from the templates with their header comments, an initial ledger entry, and an initial changelog entry. Create `GLOSSARY.md` from its template with relevant terms used in the roadmap; update it after generating the active stage. Do not create any stage file yet.
+- Alongside `ROADMAP.md`, create `PROGRESS.md` and `CHANGELOG.md` from the templates with their header comments, an initial ledger entry, and an initial changelog entry timestamped in UTC. Create `GLOSSARY.md` from its template with relevant terms used in the roadmap; update it after generating the active stage. Do not create any stage file yet.
 
-### Step 3 — Generate the active stage file `STAGE-001.md`
+### Step 3 — Generate the active stage file `stages/STAGE-001.md`
 
-Create only the active stage file now. Do not pre-generate later stage files. Use the stage template and keep this section order:
+Create the `stages/` subdirectory if needed, then create only the active stage file there. Do not pre-generate later stage files. Use the [stage template](references/artifact-templates.md#stage-xxxmd). Keep the five instructional sections in this order, with a Table of contents & progress near the top and a complete References list after the gate rubric. The table of contents links to the stage's own instructional sections and tracks completion; it is not a list of external resources. Link resources where they are used in the guide and list them once in References. Do not add a separate resource quick-links index.
 
-1. **Quick Win (5–15 minutes)** — produces a visible result and begins with a 2–3 minute warm-up inside the time box. For `STAGE-001.md`, there is no earlier stage to review: if the learner has demonstrated relevant prerequisite knowledge, briefly retrieve only that material; otherwise use a **first-look warm-up**, not “retrieval” or “spaced review.” Show a tiny model, give one concrete low-stakes prompt, and explicitly say that no prior knowledge is required and the attempt is not scored. For every later stage, use actual retrieval from one or more earlier stages. The Quick Win itself is a small production task whose output the learner can see or save.
-2. **Prerequisite retrieval check** — a short, production-style check of only the minimum knowledge needed for this stage. No multiple choice or true/false. Do not treat unfamiliarity as failure: if a required prerequisite has not yet been taught or evidenced, give a brief explanation and worked example before asking for a retry, or insert remediation only when the learner needs a prerequisite that belongs earlier in the path. Explicitly say when Stage 1 has no prerequisite and the learner can start from zero.
-3. **Guide (concepts + hybrid resources)** — explain the stage's core concepts in short, clearly headed chunks, using plain language and a small worked example or visual structure where useful. Keep essential material concise and mark optional deeper theory as such; avoid walls of text. Explain specialized or potentially unfamiliar terms in plain language at first use, and add them to `GLOSSARY.md` (see below). Include 2–3 **anchored current resources found via web search**. Each resource must be a specific page/video/lesson (not a bare homepage or search result), and each must carry the note **"verify this link is live and current"**. List the **search queries used** so the learner can re-run them later. If web search is unavailable in the current environment, state that explicitly, mark candidate links as unverified, and still include the search queries. Prefer free resources. If a paid resource is mentioned, label it **optional** and pair it with a free alternative.
+1. **Quick Win (5–15 minutes)** — produces a visible result. It **opens with a warm-up retrieval** of a previous stage (2–3 minutes, included in the time box). For `STAGE-001.md`, retrieve only from prerequisites the learner has shown they know or from a completed diagnostic. If there is no such material, say no prior knowledge is required, offer a tiny orientation/model first, and invite a low-stakes attempt; explicitly allow “not sure” without penalty. For every later stage, retrieve from one or more earlier stages. The Quick Win itself is a small production task whose output the learner can see or save.
+2. **Prerequisite retrieval check** — a short, production-style check of only the minimum knowledge needed for this stage. No multiple choice or true/false. Do not treat unfamiliarity as failure: if a required prerequisite has not yet been taught or evidenced, give a brief explanation and worked example **in this section, before asking for a retry**. Never point the learner to a later section for material needed now. Insert remediation only when the learner needs a prerequisite that belongs earlier in the path. Explicitly say when Stage 1 has no prerequisite and the learner can start from zero.
+3. **Guide (concepts + hybrid resources)** — explain the stage's core concepts in short, clearly headed chunks, using plain language and a small worked example or visual structure where useful. Keep essential material concise and mark optional deeper theory as such; avoid walls of text. Explain specialized or potentially unfamiliar terms in plain language at first use, and add them to `GLOSSARY.md` (see below). Include 2–3 **anchored current resources found via web search**. Each resource must be a specific page/video/lesson (not a bare homepage or search result), carry the note **"verify this link is live and current"**, and appear as a direct clickable link where it is used and in the complete References list. Whenever the guide names or relies on a resource, link the natural title or phrase directly to that specific URL. List the **search queries used** so the learner can re-run them later. If web search is unavailable in the current environment, state that explicitly, mark candidate links as unverified, and still include the search queries. Prefer free resources. If a paid resource is mentioned, label it **optional** and pair it with a free alternative.
 4. **Practice assignments** — 2–4 production assignments that build toward the gate, including one that transfers to a new context. Interleave earlier skills or sub-skills where the domain allows. Include brief self-check criteria.
 5. **Gate rubric** — the production gate task plus the per-stage rubric described in Step 4.
 
 When a Quick Win, practice, or gate asks the learner to create or save a document/file, state the exact filename and repository-relative location, and include a complete copy-ready template with the required headings and prompts — never only name headings and expect the learner to invent the layout. Give brief, tool-neutral instructions for using the template. If a separate file is not needed, let the learner submit the work in chat or another accessible format instead.
+
+**No forward dependencies in learner-facing sequences:** within a stage, phase, or ordered activity, introduce an example, explanation, term, resource, or artifact before asking the learner to use or rely on it. Never direct the learner to material that appears only in a later step or section as if it were already available (for example, “use the worked example below” from an earlier section). If an earlier activity needs that material, include it before or within that activity, or move/defer the activity. Before delivering staged instructions, read them in learner-facing order and audit every activity for dependencies on later content. Table-of-contents links may point ahead for navigation, but are not a substitute for introducing required content first.
+
+**Persisting stage activity:**
+
+- In the stage file's Table of contents & progress, make every list entry a Markdown checkbox, including section/group entries that have nested activities. Link each entry to its section; include checkboxes for warm-up retrieval, Quick Win production, prerequisite retrieval check, guide review, every practice assignment, and gate passed. Give Quick Win's warm-up and production task separate headings, and give each practice assignment its own descriptive heading so the links jump to the right place.
+- Preserve hierarchy in checkbox lists: nest related activity checkboxes beneath their checkbox group entries and indent each child list item by two spaces relative to its parent. Never use plain bullets for checklist entries or flatten nested checkboxes. Check a group entry only when all of its child activities are complete.
+- Start unchecked (`[ ]`); check (`[x]`) an activity only after the learner submits the work or explicitly confirms completion. For guide review, explicit confirmation is enough. A failed gate attempt stays unchecked; check gate passed only after the gate passes, then set the stage status to Passed and update the roadmap and progress ledger as specified in Step 4.
+- When resuming, read and continue from the saved checklist, never infer completion from chat history or elapsed time. Update the active stage file as activities are completed; once passed, preserve that file and its final checkbox state.
+- If file writing is unavailable, provide the exact updated contents or checkbox changes for the learner to save, and do not claim the state is persisted until saved. Explain that cross-device access depends on the learner sharing or synchronizing the learning-system directory; do not imply the skill syncs files automatically.
 
 **Stage 1 task sizing:** Keep `STAGE-001.md`'s Quick Win and first practice task to one small, scaffolded action. Scope its gate to the foundational outcomes actually taught in that stage, not a polished, full-sized version of the learner's end goal. Build toward larger, multi-part deliverables across later stages; an early attempt may be brief and rough, and can be submitted in chat.
 
@@ -123,7 +134,15 @@ If the stage is marked "likely already mastered — confirm with diagnostic", ad
 
 For all learner-facing teaching and feedback, in chat and in learning-system files, default to a concise, scannable format: short paragraphs, descriptive headings, numbered steps, tables, or simple diagrams when they improve clarity. Keep the necessary theory, but prioritize what the learner needs now and offer deeper detail as optional rather than burying the task in exposition.
 
-- Whenever you introduce or refer to an official heading, example, document, template, or other reference, identify its source and location. Name the document and section, or give its repository-relative path when applicable. Do not use a vague label and expect the learner to infer which source you mean.
+### Activity responses and handoffs
+
+- Before responding to a learner's turn, identify the active activity and its requested output, then classify the message against that task and the conversation state. Treat a message that fulfills the requested activity as submitted work, even if it is phrased as a question; a question mark or direct-question wording alone does not turn it into a request for an answer.
+- When the activity asks the learner to submit, formulate, or record a question for later investigation, acknowledge or record the submitted question without answering it, then give the next requested activity step. If an activity is meant to have the learner ask the coach a question and receive an answer, say that explicitly in the activity instructions.
+- Answer a submitted question only when the learner clearly pauses or changes the activity and explicitly asks for an answer. After answering, say how they can resume the active activity. If it is genuinely unclear whether they are submitting the activity or asking a separate question, ask one brief clarifying question instead of guessing.
+- Close each substantive response to submitted work or a learning question with a specific handoff: say what the learner should do next and where to do it. For practice or warm-ups, point to the next task or requested revision; for a passed gate, point to the newly unlocked stage; for a failed gate, give the retry task and do not advance; for a standalone question outside an active activity, answer it and offer one relevant, optional next step. Do not use a generic or unrelated follow-up prompt.
+- Make each activity state what the learner should submit and what the coach will do with it, so the expected response is clear before the learner starts.
+
+- Whenever you introduce or refer to an official heading, example, document, template, or other reference, identify its source and location, and make its natural title or phrase a clickable link to the specific page or file. Name the document and section, or give its repository-relative path when applicable; do not leave a bare URL, unlinked filename, or vague label for the learner to resolve.
 - Make each instruction understandable on its own. Include the context needed to understand what a reference means, and state plainly what the learner should look at and what they should do.
 - Use plain, specific wording. Explain unfamiliar terms when needed, and avoid unnecessary jargon or making a basic task sound more complicated than it is.
 - Speak conversationally and respectfully, like an experienced instructor guiding a learner.
@@ -151,7 +170,7 @@ For every stage, write a **criterion-referenced rubric**:
 
 Evaluate a submitted gate as follows:
 
-- **On pass (≥ threshold):** append a dated pass entry to `PROGRESS.md` (stage, score, criteria met, evidence/artifact, result), update the roadmap status to "Passed", and only then generate the next stage file with its opening warm-up retrieval. If the final stage passed, mark the roadmap complete. Never rewrite old ledger entries.
+- **On pass (≥ threshold):** append a dated pass entry to `PROGRESS.md` (stage, score, criteria met, evidence/artifact, result), update the roadmap status to "Passed", and only then generate the next stage file under `stages/` with its opening warm-up retrieval. If the final stage passed, mark the roadmap complete. Never rewrite old ledger entries.
 - **On fail (< threshold):** give **targeted corrective feedback** for each unmet criterion (what was missing, what concept or resource to revisit), and give a **retry task**. Append the failed attempt to `PROGRESS.md`. **Do not generate the next stage file.** The learner may retry the gate; repeated failure is a signal to use Step 6 (backfill/remediation).
 - The ledger is **append-only**: to correct a mistake, append a new entry; never edit or delete an old one.
 
@@ -161,7 +180,7 @@ When the user asks to refresh, re-scope, or update the roadmap:
 
 - **Preserve completed stage files and their gate results unchanged.** Do not edit, regenerate, or delete completed `STAGE-XXX.md` files or past `PROGRESS.md` entries.
 - **Regenerate only the future portion of `ROADMAP.md`** (stages not yet passed) and the next/active stage file. Keep completed stage rows and placement evidence verbatim.
-- **Append a `CHANGELOG.md` entry** stating **what changed, why, and what was preserved**. The changelog is append-only.
+- **Insert a `CHANGELOG.md` entry at the top** stating **what changed, why, and what was preserved**. Timestamp it in UTC using ISO 8601 format (`YYYY-MM-DDTHH:MM:SSZ`), and keep entries ordered newest first. Preserve existing entries verbatim; never edit or delete them.
 - **Never silently rewrite completed history.** If the user wants to re-scope a completed stage, **ask first** and record the confirmed change in `CHANGELOG.md`; keep the original stage file and gate result intact, adding an amendment note rather than overwriting them.
 
 ### Step 6 — Backfill / auto-adjust
@@ -171,7 +190,7 @@ Trigger this when the prerequisite retrieval check fails, or when the learner la
 - **Insert a remediation stage without destroying history.** Keep all completed stage files and past ledger entries untouched.
 - Use **suffix numbering** for the inserted stage (e.g., `STAGE-004b.md` after `STAGE-004.md`, or `STAGE-002b.md` for a missing prerequisite from Stage 2; `STAGE-000b.md` before `STAGE-001.md`). Suffix numbering sorts correctly with zero-padded IDs. Alternatively, reflow only not-yet-completed future stages and their roadmap rows; never renumber completed stages.
 - Make the remediation stage the active stage with the same standard structure (Quick Win, warm-up/prerequisite retrieval, guide, practice, production gate). After it is passed, resume the original next stage. Keep completed stage files untouched, and do not pre-generate the paused future stage file (if it already exists, keep its file and history intact).
-- **Append a `CHANGELOG.md` entry** recording that the remediation was inserted, the reason (which check failed or what was reported missing), what was changed, and what was preserved.
+- **Insert a `CHANGELOG.md` entry at the top** recording that the remediation was inserted, the reason (which check failed or what was reported missing), what was changed, and what was preserved. Use a UTC ISO 8601 timestamp (`YYYY-MM-DDTHH:MM:SSZ`) and keep entries ordered newest first; preserve existing entries verbatim.
 - Append a note to `PROGRESS.md` for the failed check or the reported gap. Use dated entries.
 
 ## Output artifacts
@@ -180,18 +199,18 @@ Trigger this when the prerequisite retrieval check fails, or when the learner la
 |---|---|---|
 | `ROADMAP.md` | The full learning plan: goal, evidence/assumptions, domain branch, methods, and every stage from fundamentals to the goal with title, quest hook, gate summary, Bloom focus, effort estimate, and status. | Generated fully at setup. On refresh, preserve completed rows and regenerate only the future portion. |
 | `PROGRESS.md` | Append-only ledger of what completed, when, and the gate result (score, criteria, evidence/artifact, feedback, retry outcomes). | Append only. Never edit or delete prior entries; add a new dated entry for corrections. |
-| `STAGE-XXX.md` | The active stage packet, containing the Quick Win, prerequisite retrieval check, guide with hybrid resources, practice, and gate rubric. | Generated one at a time; completed stage files are preserved unchanged. Zero-padded 3-digit IDs. |
-| `CHANGELOG.md` | Append-only record of structural changes: initial creation, roadmap refreshes, remediation insertions, and confirmed re-scopes. | Append only. Each entry states what changed, why, and what was preserved. |
+| `stages/STAGE-XXX.md` | The active stage packet, containing the Quick Win, prerequisite retrieval check, guide with hybrid resources, practice, gate rubric, and a linked activity checklist with saved completion state. | Generated one at a time in `stages/`; update active-stage checkboxes as activities are confirmed, then preserve the passed stage file unchanged. Zero-padded 3-digit IDs. |
+| `CHANGELOG.md` | Immutable, newest-first record of structural changes: initial creation, roadmap refreshes, remediation insertions, and confirmed re-scopes. | Insert each entry at the top with a UTC ISO 8601 timestamp (`YYYY-MM-DDTHH:MM:SSZ`). Keep entries ordered newest first; never edit or delete existing entries. Each entry states what changed, why, and what was preserved. |
 | `GLOSSARY.md` | Alphabetized explanations of specialist or potentially unfamiliar terms used by this learning system, each with a plain-language definition and contextual usage sentence. | Create at setup and update as terms appear; keep entries alphabetized and do not duplicate terms. |
 
-**Every file begins with a short header explaining what the file is for** (HTML comment, as shown in `references/artifact-templates.md`).
+**Every file begins with a short header explaining what the file is for** (HTML comment, as shown in [`references/artifact-templates.md`](references/artifact-templates.md)).
 
 ## Hard learning-science constraints
 
-These are rules you must not violate. See `references/learning-science.md` for the evidence and rationale.
+These are rules you must not violate. See [`references/learning-science.md`](references/learning-science.md) for the evidence and rationale.
 
 1. **Production over recognition for every gate.** Every gate task requires the learner to explain, apply, build, teach, roleplay, perform, or produce an artifact evaluated against observable criteria. No multiple choice, true/false, matching, or other recognition quiz.
-2. **Spaced review.** Every stage after Stage 1 opens with a warm-up retrieval of material from a previous stage. Stage 1 has no earlier stage to review; use retrieval only for relevant prior knowledge the learner has demonstrated. When there is none, orient the learner with a brief model and a concrete, low-stakes first-look prompt instead of testing or penalizing unfamiliarity.
+2. **Spaced review.** Every later stage opens with a warm-up retrieval of material from a previous stage. Stage 1 retrieves only demonstrated prior knowledge; when none exists, orient the learner with a brief model and a low-stakes attempt instead of testing or penalizing unfamiliarity.
 3. **Interleaving where the domain allows.** Practice assignments mix current material with earlier skills or related sub-skills rather than only massing one drill. For domains where early blocked practice is necessary for safety or form, block briefly, then interleave.
 4. **Artifact over claim.** "I studied it" or "I understand it" is not evidence. A produced explanation, performance, recording, transcript, or artifact evaluated against criteria is evidence. This applies with special force to physical and social skills.
 5. **No deadlines; mastery gates only.** Never assign due dates or tie progression to elapsed time. Time availability sizes stages and suggests cadence only; the learner advances only by meeting the gate.
