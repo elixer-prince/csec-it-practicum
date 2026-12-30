@@ -14,6 +14,22 @@ If an activity requires or accepts a non-text format, name the exact available c
 
 ## Learner-facing tables
 
+### Example (comparison row with no supported overlap)
+
+This illustrative row shows how to cite both source locators and give full credit to a well-supported negative finding; it is an example, not a claim about real sources.
+
+| Source A evidence (locator) | Source B evidence (locator) | Supported overlap (or 'none established' with reason) |
+|---|---|---|
+| “The bank widened after the storm.” (`A, §2, para. 3`) | “The bank raised its interest rate.” (`B, §4, para. 1`) | none established — shared term only: Source A uses “bank” for a river edge, while Source B uses it for a financial institution. |
+
+### Example (priority-ranking row supported by recurrence)
+
+This illustrative row demonstrates how a recurrence pattern can support a priority; it is not a claim about a real curriculum.
+
+| Rank | Priority | Evidence reason |
+|---|---|---|
+| 1 | Unit 1 content | Appears in Grades 7, 8, and 9 — Unit 1 (recurrence across all three grades). |
+
 Before delivering a learning artifact or response, audit every table the learner will see. Add brief prose immediately before each table that explains why it appears and what the learner should do with it; explain row and column meanings when they are not obvious. Identify informational or source-summary tables as references to read/use, and distinguish them from response templates to complete. For fill-in tables, say what belongs in each field and what evidence or source should support the entry. For evidence or comparison tables, distinguish claims supplied by sources from judgments the learner must make, and state what the evidence does and does not support. For rubrics, say how criteria are scored and how the pass threshold is applied. Do not rely on a title or column headings alone. Keep the explanation to one sentence when that is enough, and do not repeat what nearby instructions already explain.
 
 ---
@@ -218,13 +234,13 @@ Include one matching checkbox link in the Table of contents & progress for every
 
 ## 5. Gate rubric
 
-### Gate task (production required)
+### Gate task (assess learner-produced evidence)
 
-<One production task requiring explain/apply/build/teach/roleplay/perform/produce. Do not provide its answer or complete its artifact. State exactly what to submit and the conditions, how and where to submit it, and what the coach will evaluate/update. Default to a reply in this chat and explicitly say no separate file is required. If a file is required, explicitly say it is required, give its exact filename and repository-relative path, save instructions, and a complete copy-ready blank template with all required headings/prompts. If another channel is required or accepted, name the supported channel and exact action, explain how the coach can access/review it, and give the fallback. No multiple choice or true/false.>
+<State what learner-produced evidence the gate will assess; it may include accessible work from earlier activities in this same stage. Do not provide answers or complete learner artifacts. Identify exactly what evidence to submit or make accessible, how and where to provide it, and what the coach will evaluate/update. Do not require the learner to reproduce work that already demonstrates a criterion. Request new production only for an unmet criterion or a genuine synthesis, transfer, or performance objective not already demonstrated. If new production is needed, use an explain/apply/build/teach/roleplay/perform/artifact task, not recognition. Default to a reply in this chat and explicitly say no separate file is required. If a file is required, explicitly say it is required, give its exact filename and repository-relative path, save instructions, and a complete copy-ready blank template with all required headings/prompts. If another channel is required or accepted, name the supported channel and exact action, explain how the coach can access/review it, and give the fallback. No multiple choice or true/false.>
 
 ### Rubric (criterion-referenced)
 
-Use this rubric to self-check gate evidence and see how the coach will score it: each row is one criterion, the Bloom level names its intended thinking skill, and the final column describes observable evidence for full credit. Score each criterion 0–2 (0 = not shown, 1 = partly shown, 2 = clearly met), divide the total by `2 × number of criteria`, and pass at **80% or higher**. If a different threshold is used, state it and why.
+Use this rubric to self-check gate evidence and see how the coach will score it: each row is one criterion, the Bloom level names its intended thinking skill, and the final column describes observable evidence for full credit. The coach evaluates the learner's gate work together with accessible learner-produced evidence from earlier activities in this same stage; work that already meets a criterion need not be reproduced. Score each criterion 0–2 (0 = not shown, 1 = partly shown, 2 = clearly met), divide the total by `2 × number of criteria`, and pass at **80% or higher**. If a different threshold is used, state it and why.
 
 | # | Observable criterion (what the learner must show or produce) | Bloom level | Evidence that earns 2 |
 |---|---|---|---|
@@ -236,8 +252,8 @@ Use this rubric to self-check gate evidence and see how the coach will score it:
 
 ### Gate result
 
-**On pass:** append a dated entry to [PROGRESS.md](PROGRESS.md), check `Stage passed` and any completed parent group in this file, mark this stage Passed in [ROADMAP.md](ROADMAP.md), then preserve this completed file and generate the next stage file in `stages/` (opening with a warm-up retrieval of this stage).
-**On fail:** receive targeted feedback per unmet criterion and a retry task; append the attempt to [PROGRESS.md](PROGRESS.md); the next stage is not generated.
+**On pass:** after evaluating the learner's gate work and accessible same-stage portfolio evidence against the rubric and threshold, append a dated entry to [PROGRESS.md](PROGRESS.md), check `Stage passed` and any completed parent group in this file, mark this stage Passed in [ROADMAP.md](ROADMAP.md), then preserve this completed file and generate the next stage file in `stages/` (opening with a warm-up retrieval of this stage).
+**On fail:** receive criterion-specific feedback and only the focused addition, correction, or transfer task needed for unmet criteria; append the attempt to [PROGRESS.md](PROGRESS.md); the next stage is not generated.
 
 ## References
 

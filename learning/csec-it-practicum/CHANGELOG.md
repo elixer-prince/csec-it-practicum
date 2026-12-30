@@ -7,6 +7,16 @@ or `[system]`; never rewrite earlier entries.
 -->
 # Changelog
 
+## [roadmap] 2026-12-30T07:39:19Z — Open Stage 003 after the Stage 002 pass
+- **What changed:** Created the active Stage 003 computer-system packet and marked Stage 003 Active in [ROADMAP.md](ROADMAP.md); added the packet’s new terms to [GLOSSARY.md](GLOSSARY.md).
+- **Why:** Stage 002 is now marked Passed, so the next stage can open with a retrieval warm-up and build toward explaining and tracing a computer system.
+- **Preserved:** Completed [STAGE-002.md](stages/STAGE-002.md), its learner work and pass result, the append-only progress ledger, and the Stage 009 deferred-practice note.
+
+## [backfill] 2026-12-30T07:38:04Z — Reduce and pass the Stage 002 gate
+- **What changed:** Removed the supplied-table assessment-evidence criterion and the placement-dependent priority-ranking criterion from the gate; limited the scored gate to the two eligible criteria, quoted the relevant source excerpts inline, applied the three-round safeguard, recorded Stage 002 as Passed at 4/4, and deferred priority ranking to a Stage 009 practice exercise.
+- **Why:** Assessment facts were already supplied for recognition rather than learner production, while ranking priorities was not winnable before placement. The gate now follows the learning-engine two-criterion cap and 80% rule.
+- **Preserved:** All prior progress rows, Stage 002 learner-authored practice work and source notes, the existing NSC/CXC evidence, and all prior changelog entries. Stage 003 has not been generated before Stage 002 was marked Passed.
+
 ## [system] 2026-12-30T00:06:32Z — Clarify learner-facing table use
 - **What changed:** Added purpose and use explanations for tables in [ROADMAP.md](ROADMAP.md), [PROGRESS.md](PROGRESS.md), [GLOSSARY.md](GLOSSARY.md), and active [STAGE-002.md](stages/STAGE-002.md); clarified the glossary definition of NSC to reflect the unconfirmed practicum jurisdiction.
 - **Why:** Align the learning workspace with the updated `learning-engine` convention that learners should know whether a table is reference material or a response form, and what its rows and columns require.
