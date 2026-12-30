@@ -19,10 +19,10 @@ This is both navigation and the saved checklist for this stage. Check an activit
   - [x] [Quick Win production](#quick-win-production)
 - [x] [Prerequisite retrieval check](#2-prerequisite-retrieval-check)
 - [x] [Guide review](#3-guide)
-- [ ] [Practice assignments](#4-practice-assignments)
+- [x] [Practice assignments](#4-practice-assignments)
   - [x] [Practice 1: Map the NSC](#practice-1-map-the-nsc)
   - [x] [Practice 2: Verify and map the CSEC edition](#practice-2-verify-and-map-the-csec-edition)
-  - [ ] [Practice 3: Compare coverage and set priorities](#practice-3-compare-coverage-and-set-priorities)
+  - [x] [Practice 3: Compare coverage and set priorities](#practice-3-compare-coverage-and-set-priorities)
 - [ ] [Gate](#5-gate-rubric)
   - [ ] [Stage passed](#gate-result)
 
@@ -153,16 +153,16 @@ Complete one row per theme, cite both curriculum locations where applicable, and
 
 | Theme / planning question | NSC location and evidence | CSEC location and evidence | Supported overlap | Difference, gap, or limitation |
 |---|---|---|---|---|
-|  |  |  |  |  |
-|  |  |  |  |  |
+| Web authoring| Grade 9, Term 3, Unit 6 is “Web Authoring” (overview, printed p. 99) | “Word Processing, Presentation and Web Page Design” is Section 6 in the CXC subject-page outline | We can infer from the titles that both of them will talk about webpage design and maybe how to create websites. | We cannot determine what the details of both of these topics are based on the headings. So I can't answer this part. But that's what I will count as what can be inferred. We cannot infer the specific details of the curriculum based or of the unit based on the title alone |
+| Problem solving| NSC Unit 7: Problem Solving| Unit 7: Problem-Solving and Program Design | Based on the title of the NSC, I can assume that we are going to learn about problem solving, probably how to solve problems properly. And maybe the process or steps involved. I assume that, and this is based on what I see. One is about problem solving and one includes program design as well. So maybe program design is a way we could solve problems. That's just what I can infer from the titles though | What we can't infer is the precise nature of problem solving and the steps to solve them because those are located in the details of these lessons. |
 
 Rank three preparation priorities using source evidence or a practicum assignment explicitly confirmed by the learner. If placement is still unknown, mark the assignment “to confirm.” Complete the rows in rank order, giving the topic/outcome, the evidence that supports its priority, and what you would learn or produce later.
 
 | Rank | Topic / outcome | Evidence for priority (source location or confirmed placement need) | What to learn or produce later |
 |---|---|---|---|
-| 1 |  |  |  |
-| 2 |  |  |  |
-| 3 |  |  |  |
+| 1 | Unit 1: Health and Safety; | To confirm| Maybe a paragraph answering a question based on what I learnt, IDK. |
+| 2 | Unit 2: Foundation of Hardware and Software | To confirm| I can't answer yet because I do not know what the details of the topic are. |
+| 3 | Unit 3: Data Communication, Networking and the Internet; | To confirm| Same as my second answer; no idea what to do.|
 
 Reply in this chat with the completed comparison and priority tables; no separate file is required. I will check the transfer reasoning and identify unsupported links between topics. If your priority depends on an unverified syllabus or practicum assignment, label it “to confirm.”
 
