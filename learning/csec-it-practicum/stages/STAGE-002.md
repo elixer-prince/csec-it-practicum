@@ -22,7 +22,8 @@ This is both navigation and the saved checklist for this stage. Check an activit
 - [x] [Practice assignments](#4-practice-assignments)
   - [x] [Practice 1: Map the NSC](#practice-1-map-the-nsc)
   - [x] [Practice 2: Verify and map the CSEC edition](#practice-2-verify-and-map-the-csec-edition)
-  - [x] [Practice 3: Compare coverage and set priorities](#practice-3-compare-coverage-and-set-priorities)
+  - [x] [Practice 3: Compare coverage](#practice-3-compare-coverage)
+  - [x] [Practice 4: Set priorities](#practice-4-set-priorities)
 - [ ] [Gate](#5-gate-rubric)
   - [ ] [Stage passed](#gate-result)
 
@@ -145,7 +146,7 @@ Reply in this chat with either confirmation that the comparison table is accurat
 
 **Self-check:** Before replying, check whether each outline is attributed to the right source snapshot and whether adoption and current assessment rules are marked unresolved when they are not confirmed. You do not need to send separate answers to the self-check.
 
-### Practice 3: Compare coverage and set priorities
+### Practice 3: Compare coverage
 
 Transfer the mapping method to a new planning context: imagine a Grade 8 school club preparing a student survey. Use the extracted maps to decide what can and cannot be supported by the evidence; do not assume either source includes this exact project. Compare at least two themes, such as hardware/software, spreadsheets, or problem solving.
 
@@ -156,6 +157,12 @@ Complete one row per theme, cite both curriculum locations where applicable, and
 | Web authoring| Grade 9, Term 3, Unit 6 is “Web Authoring” (overview, printed p. 99) | “Word Processing, Presentation and Web Page Design” is Section 6 in the CXC subject-page outline | We can infer from the titles that both of them will talk about webpage design and maybe how to create websites. | We cannot determine what the details of both of these topics are based on the headings. So I can't answer this part. But that's what I will count as what can be inferred. We cannot infer the specific details of the curriculum based or of the unit based on the title alone |
 | Problem solving| NSC Unit 7: Problem Solving| Unit 7: Problem-Solving and Program Design | Based on the title of the NSC, I can assume that we are going to learn about problem solving, probably how to solve problems properly. And maybe the process or steps involved. I assume that, and this is based on what I see. One is about problem solving and one includes program design as well. So maybe program design is a way we could solve problems. That's just what I can infer from the titles though | What we can't infer is the precise nature of problem solving and the steps to solve them because those are located in the details of these lessons. |
 
+Reply in this chat with the completed comparison table; no separate file is required. I will check the transfer reasoning and whether the comparisons stay within what the source evidence supports.
+
+**Self-check:** Before replying, check whether each comparison cites both sources where applicable. You do not need to send separate answers to the self-check.
+
+### Practice 4: Set priorities
+
 Rank three preparation priorities using source evidence or a practicum assignment explicitly confirmed by the learner. If placement is still unknown, mark the assignment “to confirm.” Complete the rows in rank order, giving the topic/outcome, the evidence that supports its priority, and what you would learn or produce later.
 
 | Rank | Topic / outcome | Evidence for priority (source location or confirmed placement need) | What to learn or produce later |
@@ -164,9 +171,9 @@ Rank three preparation priorities using source evidence or a practicum assignmen
 | 2 | Unit 2: Foundation of Hardware and Software | To confirm| I can't answer yet because I do not know what the details of the topic are. |
 | 3 | Unit 3: Data Communication, Networking and the Internet; | To confirm| Same as my second answer; no idea what to do.|
 
-Reply in this chat with the completed comparison and priority tables; no separate file is required. I will check the transfer reasoning and identify unsupported links between topics. If your priority depends on an unverified syllabus or practicum assignment, label it “to confirm.”
+Reply in this chat with the completed priority table; no separate file is required. I will check that each priority is justified by evidence. If your priority depends on an unverified syllabus or practicum assignment, label it “to confirm.”
 
-**Self-check:** Before replying, check whether each comparison cites both sources where applicable and whether all three priorities are supported by evidence rather than familiarity alone. You do not need to send separate answers to the self-check.
+**Self-check:** Before replying, check whether all three priorities are supported by evidence rather than familiarity alone. You do not need to send separate answers to the self-check.
 
 ## 5. Gate rubric
 
