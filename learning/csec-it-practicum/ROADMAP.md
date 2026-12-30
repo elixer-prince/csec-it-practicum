@@ -25,6 +25,8 @@ rows remain unchanged and only the future portion is regenerated.
 
 ## Stages
 
+Use this as the learning-path overview, not a response form: each row is one stage, the linked file contains its instructions, the gate summary describes the evidence to produce, the effort estimate is for sizing rather than a deadline, and the status shows progression. Open the linked file for the active stage's tasks.
+
 | Stage file | Title | Quest hook (one line) | Gate criteria summary | Bloom focus | Effort estimate (sizing only) | Status |
 |---|---|---|---|---|---|---|
 | [STAGE-001.md](stages/STAGE-001.md) | Decode a Syllabus Entry | Learn to separate the curriculum’s words from your own explanation without guessing. | Produce one source-checked NSC entry and one CSEC entry, each with a source location, plain-language meaning, and an explicit unknown or follow-up question. | Remember → Understand → Apply | ~1–2 focused hours | Passed |

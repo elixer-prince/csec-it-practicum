@@ -7,6 +7,8 @@ duplicate entries. Explain terms in context as well as listing them here.
 -->
 # Glossary
 
+Use this as a reference when a term is unfamiliar, not as a worksheet: each row gives one term's plain-language meaning and how it is used in this learning system.
+
 | Term (A–Z) | Plain-language definition | How it is used here |
 |---|---|---|
 | Adopted syllabus | The syllabus edition a school or examination programme actually uses. | Stage 002 records the CSEC document edition and whether the school has confirmed it. |
@@ -27,7 +29,7 @@ duplicate entries. Explain terms in context as well as listing them here.
 | Interleaved practice | Mixing practice of related skills or problem types instead of completing only one type at a time. | The roadmap uses interleaved practice to help transfer learning across grades and topics. |
 | Mail merge | A document feature that combines a template with a list of records to create personalized copies. | Stage 006 includes producing a formatted document with a mail-merge workflow. |
 | Microteaching | A short rehearsal of teaching, often with a small group or a brief lesson segment. | The final stage uses microteaching to practice explaining content and responding to learners. |
-| NSC | Jamaica’s National Standards Curriculum, as assumed for this practicum’s Grades 7–9 guide. | Stage 001 uses a Grade 7 NSC unit as one source-reading example. |
+| NSC | A National Standards Curriculum that sets learning expectations; the applicable jurisdiction depends on the practicum placement. | Stage 002 treats Jamaica’s Grades 7–9 guide as a candidate source until the placement’s NSC is confirmed. |
 | Pseudocode | A readable, programming-like description of an algorithm that is not tied to a specific programming language. | Stage 005 uses pseudocode to express and test a solution before or alongside implementation. |
 | Retrieval practice | Learning by trying to recall or use previously learned information without first looking at it. | Later stages begin with low-stakes retrieval from material already taught. |
 | School-Based Assessment (SBA) | Assessment work completed as part of a course, alongside any external examination. | The roadmap says to confirm the adopted syllabus before planning CSEC IT SBA work. |

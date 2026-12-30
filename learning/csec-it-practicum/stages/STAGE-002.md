@@ -17,11 +17,11 @@ This is both navigation and the saved checklist for this stage. Check an activit
 - [x] [Quick Win](#1-quick-win-5-15-minutes)
   - [x] [Warm-up retrieval](#warm-up-retrieval)
   - [x] [Quick Win production](#quick-win-production)
-- [ ] [Prerequisite retrieval check](#2-prerequisite-retrieval-check)
-- [ ] [Guide review](#3-guide)
+- [x] [Prerequisite retrieval check](#2-prerequisite-retrieval-check)
+- [x] [Guide review](#3-guide)
 - [ ] [Practice assignments](#4-practice-assignments)
-  - [ ] [Practice 1: Map the NSC](#practice-1-map-the-nsc)
-  - [ ] [Practice 2: Verify and map the CSEC edition](#practice-2-verify-and-map-the-csec-edition)
+  - [x] [Practice 1: Map the NSC](#practice-1-map-the-nsc)
+  - [x] [Practice 2: Verify and map the CSEC edition](#practice-2-verify-and-map-the-csec-edition)
   - [ ] [Practice 3: Compare coverage and set priorities](#practice-3-compare-coverage-and-set-priorities)
 - [ ] [Gate](#5-gate-rubric)
   - [ ] [Stage passed](#gate-result)
@@ -66,7 +66,7 @@ Now produce a short source note from either Stage 001 entry. Include one source 
 
 A **curriculum map** is a compact outline of where topics appear and what learners are expected to learn or demonstrate. An **assessment expectation** is a task or outcome the curriculum explicitly says will be assessed. I extracted the source facts below so you can check and interpret them without having to mine the full documents. “Not located” means the checked source did not provide evidence; it does not prove that a topic or requirement is absent.
 
-The [Jamaica National Standards Curriculum Guide: Information Technology, Grades 7–9](https://pep.moey.gov.jm/wp-content/uploads/2020/09/MOE-_NSC_INFORMATION-TECHNOLOGY_Grades-7-9-Jan-2020.pdf) contents identify the Grade 7 overview on printed page 1, Grade 8 on page 49, and Grade 9 on page 99. Because the practicum placement and NSC jurisdiction are not confirmed, treat this as a verified example/candidate source, not as the assumed curriculum for your placement. The listed unit titles are:
+The [Jamaica National Standards Curriculum Guide: Information Technology, Grades 7–9](https://pep.moey.gov.jm/wp-content/uploads/2020/09/MOE-_NSC_INFORMATION-TECHNOLOGY_Grades-7-9-Jan-2020.pdf) contents identify the Grade 7 overview on printed page 1, Grade 8 on page 49, and Grade 9 on page 99. Because the practicum placement and NSC jurisdiction are not confirmed, treat this as a verified example/candidate source, not as the assumed curriculum for your placement. The following table is a source-summary reference, not a response form; use its grade-and-term groupings for Practice 1's map and compare title patterns without inferring detailed objectives.
 
 | Grade | Term | Unit headings listed in the guide |
 |---|---|---|
@@ -78,7 +78,9 @@ The [Jamaica National Standards Curriculum Guide: Information Technology, Grades
 | 8 | 3 | Unit 6: Multimedia Authoring; Unit 7: Problem Solving and Algorithm Development |
 | 9 | 1 | Unit 1: Health and Safety; Unit 2: Foundations of Hardware and Software |
 | 9 | 2 | Unit 3: Data Communication, Networking and the Internet; Unit 4: Computer Ethics and Research; Unit 5: Computing Careers |
-| 9 | 3 | Unit 6: Web Authoring; Unit 7: Problem Solving |
+| 9 | 3 | Unit 6: Web Authoring; Unit 7: Problem Solving and Algorithm Development |
+
+**Source check and correction:** The linked [Jamaica NSC guide](https://pep.moey.gov.jm/wp-content/uploads/2020/09/MOE-_NSC_INFORMATION-TECHNOLOGY_Grades-7-9-Jan-2020.pdf) does not use identical wording in every overview and detailed unit section. Grade 7's overview (printed p. 1) labels Unit 7 “Problem-Solving,” while the detailed Term 3 Unit 7 heading (printed p. 42) is “Problem Solving and Algorithm Development.” Grade 8's overview (printed p. 49) also lists Unit 8 “Algorithm Development”; its detailed Term 3 Unit 7 is “Problem Solving and Algorithm Development” (printed p. 95). Grade 8 Unit 4 remains “Computer Ethics and Research” in the detailed Term 2 unit (printed p. 78), so shortening it to “Computer Ethics” drops part of the title. Grade 9's detailed Term 3 Unit 7 is “Problem Solving and Algorithm Development” (printed pp. 135–136). I could not verify a separate Grade 9 Unit 8 in the linked guide, so do not add one without a precise source location.
 
 The [CXC Information Technology subject page](https://www.cxc.org/subject/information-technology-csec) search-indexed official page text lists this eight-section outline: **1** Fundamentals of Hardware and Software; **2** Problem-Solving and Program Design; **3** Program Implementation; **4** Applications and Implications of Information and Communications Technology; **5** Information Processing; **6** Word Processing, Presentation and Web Page Design; **7** Spreadsheets; **8** Database Management. The direct page request was unavailable to the reader tool; the exact section outline was returned from the indexed official CXC page. If you need to verify it in a browser, inspect that page’s eight-section table.
 
@@ -108,11 +110,13 @@ After reviewing this guide, reply in this chat to confirm you reviewed it and st
 
 Use the extracted Jamaica NSC unit list above to build a compact map of Grades 7–9 as a source-reading exercise. Reproduce the headings by grade and term, identify two recurring strands and one change in the sequence across grades, and cite the overview-page landmarks provided above. Mark whether this jurisdiction is applicable to your future placement as “to confirm.” Then check one listed title in the linked guide and report whether it matches the extract; do not search the full guide for every unit or infer detailed objectives from titles.
 
+This is your response table: each row covers one grade across Terms 1–3; record the headings, a title-supported pattern (or “not established”), the guide's overview-page locator, and one title checked against the guide or a correction.
+
 | Grade / term | Unit headings from the extracted list | Pattern across grades (or “not established by titles”) | Source locator | One title checked / correction |
 |---|---|---|---|---|
-| Grade 7 / Terms 1–3 |  |  | NSC overview, printed p. 1 |  |
-| Grade 8 / Terms 1–3 |  |  | NSC overview, printed p. 49 |  |
-| Grade 9 / Terms 1–3 |  |  | NSC overview, printed p. 99 |  |
+| Grade 7 / Terms 1–3 |  Unit 1: Health and Safety; Unit 2: Foundations of Hardware and Software; Unit 3: Data Communication, Networking and the Internet; Unit 4: Computer Ethics and Research; Unit 5: Computing Careers; Unit 6: Desktop Publishing (DTP); Unit 7: Problem Solving  | Units 1, 3, 4, and 5 are seen across all the grades. Unit 6 is Desktop Publishing (DTP). Unit 7 is Problem Solving. | NSC overview, printed p. 1 |  All Correct|
+| Grade 8 / Terms 1–3 |  Unit 1: Health and Safety; Unit 2(A): Foundations of Hardware and Software; Unit 3: Data Communication, Networking and the Internet; Unit 2(B): Foundations of Hardware and Software; Unit 4: Computer Ethics and Research; Unit 5: Computing Careers; Unit 6: Multimedia Authoring; Unit 7: Problem Solving and Algorithm Development  | Unit 2 is seen in all the grades as well but split into part A and B for grade 8. Unit 6 is Multimedia Authoring. Unit 7 here adds Algorithm Development. | NSC overview, printed p. 49 |  Unit 4 should be Computer Ethics. Add dedicated Unit 8 for Algorithm Development |
+| Grade 9 / Terms 1–3 |  Unit 1: Health and Safety; Unit 2: Foundations of Hardware and Software; Unit 3: Data Communication, Networking and the Internet; Unit 4: Computer Ethics and Research; Unit 5: Computing Careers; Unit 6: Web Authoring; Unit 7: Problem Solving| Unit 6 is Web Authoring. Unit seven here is same as in grade 7.| NSC overview, printed p. 99 |  Unit 7 should have and Algorthim development as well. Add dedicated Unit 8 for Algorithm Development|
 
 Reply in this chat with the completed table; no separate file is required. I will check the comparison and whether the one spot-check supports or corrects the extracted list.
 
@@ -120,14 +124,16 @@ Reply in this chat with the completed table; no separate file is required. I wil
 
 ### Practice 2: Verify and map the CSEC edition
 
-Use the two section outlines extracted in the Guide. Make a comparison of the current subject-page outline and the repository-listed CXC 30/G/SYLL 17 PDF outline, identifying the section-number changes without assuming which edition your school uses. If you are still not placed, record school adoption as “to confirm after placement”; once placed, confirm the applicable edition with the school/cooperating teacher. Use the already extracted Paper 01/Paper 02 facts only as facts about CXC 30/G/SYLL 17, and list the assessment details that still need confirmation for your class. Do not search through the full syllabus yourself.
+Use the two section outlines extracted in the Guide to review the supplied comparison table below. Check whether it identifies the section-number changes accurately; if you find an error, give the corrected value and source. If you are still not placed, leave school adoption as “to confirm after placement”; once placed, confirm the applicable edition with the school/cooperating teacher. Then use only the already extracted Paper 01/Paper 02 facts about CXC 30/G/SYLL 17 to complete the assessment-evidence table and identify what still needs confirmation for your class. Do not search through the full syllabus yourself.
+
+The first table is a supplied comparison reference, not a blank form: each row names a source snapshot, its section-outline evidence, what the comparison establishes, and what remains unverified.
 
 | Source snapshot | Section outline evidence | What the comparison establishes | What remains unverified |
 |---|---|---|---|
 | CXC subject-page outline | Eight section titles listed above; spreadsheets is Section 7 and information processing is Section 5 | The current page text uses this numbering | Which downloadable edition and school adoption it represents |
 | CXC 30/G/SYLL 17, effective May–June 2020 | Eight section titles listed above; spreadsheets is Section 5 | The 2020 PDF uses this numbering and the extracted Paper 01/Paper 02 format | Whether this is the school-adopted edition and current sitting rules |
 
-Then submit this evidence table using only the extracted 2020 PDF details. SBA means assessment work completed as part of the course alongside any external examination.
+The next table is your response table. Use only the extracted 2020 PDF details; for each assessment fact, state what it supports, where it appears, and what remains unconfirmed for your class. SBA means assessment work completed as part of the course alongside any external examination.
 
 | Extracted 2020 PDF fact | What it supports | Source locator | What still needs confirmation for your class |
 |---|---|---|---|
@@ -135,7 +141,7 @@ Then submit this evidence table using only the extracted 2020 PDF details. SBA m
 | Paper 02: 2 hours; four compulsory structured questions; profile marks 35/30/25 | Assessment structure in CXC 30/G/SYLL 17 | “Format of the Examinations” in the linked PDF | Adopted edition and any current changes |
 | PDF contents include SBA guidelines and Paper 032 for private candidates | Those components are named in the 2020 document | Contents and examination-format text in the linked PDF | Exact current candidate route and instructions |
 
-Reply in this chat with both completed tables; no separate file is required. I will check whether the version distinction and source limits are represented accurately, not whether you found unprovided details in a long document.
+Reply in this chat with either confirmation that the comparison table is accurate or a correction with its source locator, then submit the completed assessment-evidence table; no separate file is required. I will check whether the version distinction and source limits are represented accurately, not whether you found unprovided details in a long document.
 
 **Self-check:** Before replying, check whether each outline is attributed to the right source snapshot and whether adoption and current assessment rules are marked unresolved when they are not confirmed. You do not need to send separate answers to the self-check.
 
@@ -143,12 +149,14 @@ Reply in this chat with both completed tables; no separate file is required. I w
 
 Transfer the mapping method to a new planning context: imagine a Grade 8 school club preparing a student survey. Use the extracted maps to decide what can and cannot be supported by the evidence; do not assume either source includes this exact project. Compare at least two themes, such as hardware/software, spreadsheets, or problem solving.
 
+Complete one row per theme, cite both curriculum locations where applicable, and distinguish overlap supported by both sources from a difference or missing evidence; the extracts do not establish that either curriculum includes this exact club project.
+
 | Theme / planning question | NSC location and evidence | CSEC location and evidence | Supported overlap | Difference, gap, or limitation |
 |---|---|---|---|---|
 |  |  |  |  |  |
 |  |  |  |  |  |
 
-Rank three preparation priorities using source evidence or a practicum assignment explicitly confirmed by the learner. If placement is still unknown, mark the assignment “to confirm.”
+Rank three preparation priorities using source evidence or a practicum assignment explicitly confirmed by the learner. If placement is still unknown, mark the assignment “to confirm.” Complete the rows in rank order, giving the topic/outcome, the evidence that supports its priority, and what you would learn or produce later.
 
 | Rank | Topic / outcome | Evidence for priority (source location or confirmed placement need) | What to learn or produce later |
 |---|---|---|---|
@@ -168,7 +176,7 @@ Reply in this chat, in one or more messages, with the NSC map based on the extra
 
 ### Rubric (criterion-referenced)
 
-Score each criterion 0–2: **0 = not shown, 1 = partly shown, 2 = clearly met.** Divide by 10. **Pass threshold: 80%**, at least 8 of 10 points. Scores are based on the stated criteria, not compared with other learners.
+Each row is one observable criterion, the Bloom level names its intended thinking skill, and the final column describes evidence for full credit. Score each criterion 0–2: **0 = not shown, 1 = partly shown, 2 = clearly met.** Divide by 10. **Pass threshold: 80%**, at least 8 of 10 points. Scores are based on the stated criteria, not compared with other learners.
 
 | # | Observable criterion (what the learner must show or produce) | Bloom level | Evidence that earns 2 |
 |---|---|---|---|

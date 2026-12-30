@@ -7,6 +7,11 @@ or `[system]`; never rewrite earlier entries.
 -->
 # Changelog
 
+## [system] 2026-12-30T00:06:32Z — Clarify learner-facing table use
+- **What changed:** Added purpose and use explanations for tables in [ROADMAP.md](ROADMAP.md), [PROGRESS.md](PROGRESS.md), [GLOSSARY.md](GLOSSARY.md), and active [STAGE-002.md](stages/STAGE-002.md); clarified the glossary definition of NSC to reflect the unconfirmed practicum jurisdiction.
+- **Why:** Align the learning workspace with the updated `learning-engine` convention that learners should know whether a table is reference material or a response form, and what its rows and columns require.
+- **Preserved:** Completed [STAGE-001.md](stages/STAGE-001.md), all existing learner-event rows in [PROGRESS.md](PROGRESS.md), Stage 002's learner-entered table data and checklist state, and all prior changelog entries.
+
 ## [system] 2026-12-29T18:52:37Z — Apply explicit submission-channel requirements
 - **What changed:** Aligned the active Stage 002 warm-up, Quick Win, guide review, practice assignments, self-checks, and gate with the updated learning-engine instructions by stating the chat action, that no separate file is required, and how the work will be reviewed.
 - **Why:** The updated skill requires each activity to make the submission channel and coach response explicit, rather than relying on a general submission note or an implied chat default.
